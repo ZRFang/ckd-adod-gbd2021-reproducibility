@@ -1,0 +1,61 @@
+{
+  "title": "Reproducibility package for CKD-ADOD GBD 2021 comparative analysis",
+  "upload_type": "dataset",
+  "description": "Code, public-source data extracts, processed outputs, figure source data, and final table exports supporting a comparative analysis of chronic kidney disease and Alzheimer disease and other dementias using GBD 2021 estimates and NHANES 2011-2014 public-use data.",
+  "creators": [
+    {
+      "name": "Fang, Zi-Ru"
+    },
+    {
+      "name": "Ma, Si-Chao"
+    },
+    {
+      "name": "Zhang, Ying"
+    },
+    {
+      "name": "Cheng, Guang-Yu"
+    },
+    {
+      "name": "Li, Fan"
+    },
+    {
+      "name": "Liu, Hong-Kai"
+    },
+    {
+      "name": "Wang, Zi-Kun"
+    },
+    {
+      "name": "Cui, Hui-Jing"
+    },
+    {
+      "name": "Wang, Hong-An"
+    },
+    {
+      "name": "Hu, Jing"
+    },
+    {
+      "name": "Zhang, Shou-Lin"
+    },
+    {
+      "name": "Xu, Peng"
+    }
+  ],
+  "keywords": [
+    "chronic kidney disease",
+    "Alzheimer disease and other dementias",
+    "Global Burden of Disease",
+    "NHANES",
+    "DALY",
+    "reproducibility"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ZRFang/ckd-adod-gbd2021-reproducibility",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

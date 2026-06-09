@@ -1,0 +1,88 @@
+﻿"Supplementary Table S10. NHANES sample derivation, variable definitions, and low-cognition cutoffs for the secondary kidney–cognition analysis, 2011–2014.",,,,
+Panel A. Sample derivation and analytic sample sizes,,,,
+Step / analytic component,Unweighted n,Criterion / definition,Notes,Source variable(s) / file
+NHANES 2011–2014 merged public-use sample,19931,All participants in the merged 2011–2012 and 2013–2014 public-use files.,Starting sample before age restriction.,NHANES_2011_2014_raw_merged.csv
+Participants aged ≥60 years,3632,RIDAGEYR ≥60 years.,Objective cognitive tests were administered to older adults.,RIDAGEYR
+MEC-examined participants aged ≥60 years with survey design variables,3472,Aged ≥60 years with non-zero MEC examination weight and available strata/PSU variables.,Eligible secondary NHANES analytic base.,"WTMEC4YR, SDMVSTRA, SDMVPSU"
+Participants with eGFR available,3224,Serum creatinine available and eGFR calculated.,2021 CKD-EPI race-free creatinine equation.,"LBXSCR, RIDAGEYR, RIAGENDR"
+Participants with UACR available,3345,Urinary albumin-to-creatinine ratio available.,UACR expressed as mg/g.,URDACT
+Participants with both eGFR and UACR available,3137,Both kidney markers measured.,Used for the stricter both-markers-measured sensitivity definition.,"egfr, uacr"
+Participants classifiable for the primary CKD phenotype,3232,Primary CKD phenotype positive or no CKD phenotype.,Includes participants with one positive kidney marker even if the other marker was missing.,ckd
+Single-visit CKD phenotype,1167,eGFR <60 mL/min/1·73 m² and/or UACR ≥30 mg/g.,Single-visit phenotype; not confirmed chronic CKD.,"egfr, uacr, ckd"
+No CKD phenotype,2065,Both eGFR and UACR available and neither CKD criterion met.,Reference category in primary CKD-versus-no-CKD models.,"egfr, uacr, ckd"
+Indeterminate primary CKD phenotype,240,Incomplete kidney-marker information preventing classification as CKD or no CKD.,Excluded from primary CKD-versus-no-CKD models.,ckd
+Digit Symbol Substitution Test available,3014,Non-missing cognitive outcome score.,Outcome availability before complete-case covariate restriction.,Cognitive test variables
+Animal Fluency available,3110,Non-missing cognitive outcome score.,Outcome availability before complete-case covariate restriction.,Cognitive test variables
+CERAD immediate recall available,3131,Non-missing cognitive outcome score.,Outcome availability before complete-case covariate restriction.,Cognitive test variables
+CERAD delayed recall available,3126,Non-missing cognitive outcome score.,Outcome availability before complete-case covariate restriction.,Cognitive test variables
+Global cognition z score available,3124,Non-missing cognitive outcome score.,Outcome availability before complete-case covariate restriction.,Cognitive test variables
+Fully adjusted Model 3 complete-case sample for DSST,2573,"Non-missing DSST, CKD phenotype, covariates, and survey design variables.",Unweighted n reported in main Table 2.,survey_weighted_regression_ckd_cognition.csv
+Fully adjusted Model 3 complete-case sample for Animal Fluency,2643,"Non-missing Animal Fluency, CKD phenotype, covariates, and survey design variables.",Unweighted n reported in main Table 2.,survey_weighted_regression_ckd_cognition.csv
+Fully adjusted Model 3 complete-case sample for CERAD immediate recall,2659,"Non-missing CERAD immediate recall, CKD phenotype, covariates, and survey design variables.",Unweighted n reported in main Table 2.,survey_weighted_regression_ckd_cognition.csv
+Fully adjusted Model 3 complete-case sample for CERAD delayed recall,2656,"Non-missing CERAD delayed recall, CKD phenotype, covariates, and survey design variables.",Unweighted n reported in main Table 2.,survey_weighted_regression_ckd_cognition.csv
+Fully adjusted Model 3 complete-case sample for global cognition z score,2656,"Non-missing global cognition z score, CKD phenotype, covariates, and survey design variables.",Unweighted n reported in main Table 2.,survey_weighted_regression_ckd_cognition.csv
+,,,,
+"Panel B. Exposure, outcome, and covariate definitions",,,,
+Variable / domain,NHANES source variable(s),Definition used in this analysis,Model treatment / notes,Missing / categorisation rules
+Age,RIDAGEYR; age,Age in years at screening/interview.,Continuous adjustment covariate.,Non-missing among eligible participants.
+Sex/gender,RIAGENDR; sex,NHANES sex/gender variable coded as male or female.,Adjustment covariate. Described as the NHANES sex/gender variable to avoid conflating sex and gender constructs.,Binary NHANES public-use coding.
+Race and ethnicity,RIDRETH3; race_ethnicity,"Participant-reported NHANES race/ethnicity categories: Mexican American, other Hispanic, non-Hispanic White, non-Hispanic Black, non-Hispanic Asian, and other or multi-racial.",Categorical sociocultural descriptor and adjustment covariate.,Used to describe/adjust for sociocultural and structural context; not interpreted as a biological variable.
+Educational attainment,DMDEDUC2; education,Less than 9th grade; 9th–11th grade; high school graduate/GED; some college or associate degree; college graduate or above.,Categorical adjustment covariate.,Refused or don't know responses treated as missing.
+Family income-to-poverty ratio,INDFMPIR; pir,Family income-to-poverty ratio.,Continuous adjustment covariate.,Missing values excluded in complete-case models.
+Body-mass index,BMXBMI; bmi,Measured body-mass index in kg/m².,Continuous adjustment covariate in Model 3.,Missing values excluded in complete-case models.
+Diabetes,DIQ010; diabetes,Self-reported physician diagnosis of diabetes.,Binary adjustment covariate in Model 3.,Borderline diabetes grouped with no diabetes; refused/don't know treated as missing.
+Hypertension,BPQ020; BPXSY1–BPXSY4; BPXDI1–BPXDI4; hypertension,"Mean measured systolic blood pressure ≥130 mm Hg, mean measured diastolic blood pressure ≥80 mm Hg, or self-reported physician diagnosis of hypertension.",Binary adjustment covariate in Model 3.,Blood pressure means were calculated from available measured readings.
+Smoking status,SMQ020; SMQ040; smoking,"Never, former, or current smoking based on lifetime cigarette use and current smoking status.",Categorical adjustment covariate in Model 3.,Refused/don't know responses treated as missing.
+Stroke,MCQ160F; stroke,Self-reported physician diagnosis of stroke.,Binary adjustment covariate in Model 3.,Refused/don't know responses treated as missing.
+eGFR,LBXSCR; RIDAGEYR; RIAGENDR; egfr,Estimated glomerular filtration rate calculated from serum creatinine using the 2021 CKD-EPI race-free creatinine equation.,Kidney marker used to define CKD phenotype and sensitivity analyses.,Missing serum creatinine led to missing eGFR.
+UACR,URDACT; uacr,Urinary albumin-to-creatinine ratio in mg/g.,Kidney marker used to define CKD phenotype and sensitivity analyses.,Missing urine albumin or creatinine led to missing UACR.
+Single-visit CKD phenotype,egfr; uacr; ckd,eGFR <60 mL/min/1·73 m² and/or UACR ≥30 mg/g using single-visit NHANES measurements.,Primary exposure contrast: CKD phenotype versus no CKD phenotype.,No CKD required both eGFR and UACR available and neither criterion met; indeterminate participants excluded from primary models.
+DSST,CFDDS; dsst,Digit Symbol Substitution Test score; higher values indicate better performance.,Continuous outcome; also used for low-cognition secondary analysis.,Original NHANES missing/refused/special codes cleaned before analysis.
+Animal Fluency,CFDAST; animal_fluency,Animal Fluency test score; higher values indicate better performance.,Continuous outcome; also used for low-cognition secondary analysis.,Original NHANES missing/refused/special codes cleaned before analysis.
+CERAD immediate recall,CFDCST1–CFDCST3; cerad_immediate,Sum of the three CERAD word-learning immediate recall trials; higher values indicate better performance.,Continuous outcome; also used for low-cognition secondary analysis.,Requires valid immediate-recall trial information.
+CERAD delayed recall,CFDCSR; cerad_delayed,CERAD delayed recall score; higher values indicate better performance.,Continuous outcome; also used for low-cognition secondary analysis.,Original NHANES missing/refused/special codes cleaned before analysis.
+Global cognition z score,z_dsst; z_animal; z_cerad_immediate; z_cerad_delayed; global_cognition_z,"Average of available domain-specific z scores among participants with at least three valid cognitive domains, re-standardized using MEC weights.",Continuous global cognitive outcome.,Requires at least three valid cognitive domains.
+,,,,
+Panel C. Survey-weighted lowest-quartile cutoffs for secondary low-cognitive-performance analyses,,,,
+Cognitive outcome,Analysis variable,Weighted lowest-quartile cutoff,Binary low-performance definition,Notes
+DSST,dsst,40,Low DSST = score ≤ weighted 25th percentile.,Cutoffs estimated using NHANES 4-year MEC examination weights.
+Animal Fluency,animal_fluency,14,Low Animal Fluency = score ≤ weighted 25th percentile.,Cutoffs estimated using NHANES 4-year MEC examination weights.
+CERAD immediate recall,cerad_immediate,17,Low CERAD immediate recall = score ≤ weighted 25th percentile.,Cutoffs estimated using NHANES 4-year MEC examination weights.
+CERAD delayed recall,cerad_delayed,5,Low CERAD delayed recall = score ≤ weighted 25th percentile.,Cutoffs estimated using NHANES 4-year MEC examination weights.
+,,,,
+Panel D. Unweighted distribution and availability of key adjustment covariates in the eligible NHANES analytic base,,,,
+Variable,Category / status,Unweighted n,Denominator / base,Notes
+Sex/gender,Male,1687,3472,NHANES sex/gender variable.
+Sex/gender,Female,1785,3472,NHANES sex/gender variable.
+Race/ethnicity,Mexican American,325,3472,Participant-reported categories.
+Race/ethnicity,Other Hispanic,346,3472,Participant-reported categories.
+Race/ethnicity,Non-Hispanic White,1580,3472,Participant-reported categories.
+Race/ethnicity,Non-Hispanic Black,837,3472,Participant-reported categories.
+Race/ethnicity,Non-Hispanic Asian,331,3472,Participant-reported categories.
+Race/ethnicity,Other/Multi-Racial,53,3472,Participant-reported categories.
+Education,<9th grade,511,3472,DMDEDUC2 recoding.
+Education,9-11th grade,507,3472,DMDEDUC2 recoding.
+Education,High school/GED,797,3472,DMDEDUC2 recoding.
+Education,Some college/AA,911,3472,DMDEDUC2 recoding.
+Education,College graduate or above,739,3472,DMDEDUC2 recoding.
+Education,Missing,7,3472,DMDEDUC2 recoding.
+Family income-to-poverty ratio,Non-missing,3150,3472,Continuous covariate.
+Family income-to-poverty ratio,Missing,322,3472,Excluded in complete-case models.
+Body-mass index,Non-missing,3395,3472,Continuous covariate.
+Body-mass index,Missing,77,3472,Excluded in complete-case models.
+Diabetes,Yes,842,3472,Borderline diabetes grouped with no diabetes.
+Diabetes,No,2628,3472,Borderline diabetes grouped with no diabetes.
+Diabetes,Missing,2,3472,Borderline diabetes grouped with no diabetes.
+Hypertension,Yes,2759,3472,Defined using measured BP or self-reported diagnosis.
+Hypertension,No,713,3472,Defined using measured BP or self-reported diagnosis.
+Hypertension,Missing,0,3472,Defined using measured BP or self-reported diagnosis.
+Smoking status,Never,1737,3472,SMQ020/SMQ040 recoding.
+Smoking status,Former,1288,3472,SMQ020/SMQ040 recoding.
+Smoking status,Current,444,3472,SMQ020/SMQ040 recoding.
+Smoking status,Missing,3,3472,SMQ020/SMQ040 recoding.
+Stroke,Yes,299,3472,Self-reported physician diagnosis.
+Stroke,No,3166,3472,Self-reported physician diagnosis.
+Stroke,Missing,7,3472,Self-reported physician diagnosis.
+,,,,
+Note,,,,
+"Values are unweighted counts unless otherwise specified. MEC = mobile examination center; PSU = primary sampling unit. The primary CKD phenotype was based on single-visit NHANES kidney measurements and should not be interpreted as confirmed chronic CKD requiring repeated evidence of chronicity. Race and ethnicity were treated as participant-reported sociocultural descriptors and adjustment variables, not as biological constructs. Fully adjusted Model 3 complete-case samples required non-missing outcome, primary CKD phenotype, covariates, MEC examination weight, strata, and PSU data.",,,,

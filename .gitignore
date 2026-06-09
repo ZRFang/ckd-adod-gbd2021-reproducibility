@@ -1,0 +1,12 @@
+# Local/session files
+.Rhistory
+.RData
+.RDataTmp
+.Rproj.user/
+__pycache__/
+.ipynb_checkpoints/
+
+# Large full-resolution figure files are stored in Zenodo supplement, not normal GitHub
+figures/final_tiff_full_resolution/
+*.zip
+!figures/full_resolution_archive/*.zip

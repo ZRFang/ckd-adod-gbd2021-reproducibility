@@ -1,0 +1,43 @@
+﻿Table S11. Regional ecological robustness analyses for the association between CKD and ADOD burden across 21 GBD geographic regions in 2021,,,,,,
+,,,,,,
+Outcome,log-transformed ADOD age-standardized DALY rate (ASDR),,,,,
+Primary ecological predictor,log-transformed CKD age-standardized DALY rate (ASDR),,,,,
+Analytical unit,21 GBD geographic regions,,,,,
+Covariates,SDI in 2021 and population aged ≥65 years (%),,,,,
+,,,,,,
+Panel A. Main and adjusted correlation analyses,,,,,,
+Analysis,Estimate,95% CI,P value,N,Adjusted covariates,Interpretation
+Pearson correlation,-0.175,-0.564 to 0.278,0.449,21,None,Weak inverse association; not statistically significant
+Spearman rank correlation,-0.116,—,0.618,21,None,Directionally consistent with Pearson; not statistically significant
+Partial correlation adjusted for SDI,-0.111,—,0.643,21,SDI_2021,Association attenuated after adjustment for development level
+Partial correlation adjusted for SDI and population aging,-0.06,—,0.808,21,SDI_2021 + Age65plus_pct_2021,Further attenuation toward the null after adjustment for development level and population aging
+,,,,,,
+Panel B. Leave-one-region-out and influence sensitivity summary,,,,,,
+Summary metric,Estimate / value,95% CI,P value,N,Sensitivity setting,Interpretation
+Range of Pearson r across leave-one-region-out analyses,-0.345 to -0.101,—,—,20,Each region excluded once,All leave-one-region-out estimates remained negative
+Range of P values across leave-one-region-out analyses,0.137 to 0.671,—,—,20,Each region excluded once,All leave-one-region-out analyses remained non-significant
+Most negative leave-one-region-out estimate,-0.345,-0.683 to 0.116,0.137,20,Excluding Central Sub-Saharan Africa,Conclusion unchanged after exclusion of the most influential region
+Least negative leave-one-region-out estimate,-0.101,-0.520 to 0.357,0.671,20,Excluding Andean Latin America,Conclusion unchanged
+Most influential region in crude regional model,Central Sub-Saharan Africa,Cook's D = 0.356,—,21,Influence diagnostics,"Comparatively influential, but exclusion did not alter the non-significant inference"
+,,,,,,
+Panel C. Multiple linear regression model: log_ADOD_ASDR ~ log_CKD_ASDR + SDI_2021 + Age65plus_pct_2021,,,,,,
+Term,Estimate (β),95% CI,P value,HC3 robust SE,HC3 P value,Interpretation
+Intercept,6.304,3.782 to 8.825,<0.001,1.215,<0.001,Model intercept
+log_CKD_ASDR,-0.04,-0.378 to 0.298,0.808,0.153,0.799,No statistically significant independent association observed
+SDI_2021,-0.149,-1.930 to 1.632,0.862,0.786,0.852,No stable independent effect after joint adjustment
+Age65plus_pct_2021,0.509,-4.155 to 5.174,0.821,1.509,0.74,Not statistically significant in the jointly adjusted model
+,,,,,,
+Panel D. Model fit and collinearity diagnostics,,,,,,
+Metric,Value,Comment,,,,
+R-squared,0.034,Low explained variance at the 21-region ecological level,,,,
+Adjusted R-squared,-0.137,Negative adjusted R-squared indicates poor fit after accounting for model complexity,,,,
+Overall model p value,0.897,The jointly adjusted regional model was not statistically significant,,,,
+VIF: log_CKD_ASDR,3.75,Moderate collinearity,,,,
+VIF: SDI_2021,6.19,Elevated collinearity,,,,
+VIF: Age65plus_pct_2021,9.12,High collinearity; interpret jointly adjusted coefficients cautiously,,,,
+Residual and influence diagnostics,See Supplementary Figures S5–S7,Diagnostic figures accompany this table,,,,
+,,,,,,
+"Abbreviations: ADOD, Alzheimer's disease and other dementias; ASDR, age-standardized DALY rate; CKD, chronic kidney disease; HC3, heteroskedasticity-consistent covariance matrix estimator type 3; SDI, Socio-demographic Index; VIF, variance inflation factor. Pearson and Spearman correlations were calculated using log-transformed ASDRs. Partial correlations were computed using Pearson partial correlation. Leave-one-region-out sensitivity analyses recalculated the Pearson correlation after excluding each region in turn. The most influential region in the crude regional model was Central Sub-Saharan Africa (Cook's D = 0.356); its exclusion did not materially alter the non-significant inference. Additional diagnostic plots are provided in Figures S5–S7.",,,,,,
+,,,,,,
+,,,,,,
+,,,,,,

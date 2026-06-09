@@ -1,0 +1,724 @@
+﻿file,column,example_value,associated_output
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part1.csv,population_group_id,1,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part1.csv,population_group_name,All Population,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part1.csv,measure_id,1,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part1.csv,measure_name,Deaths,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part1.csv,location_id,33,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part1.csv,location_name,Armenia,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part1.csv,sex_id,3,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part1.csv,sex_name,Both,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part1.csv,age_id,13,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part1.csv,age_name,40-44 years,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part1.csv,cause_id,543,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part1.csv,cause_name,Alzheimer's disease and other dementias,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part1.csv,metric_id,1,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part1.csv,metric_name,Number,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part1.csv,year,1990,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part1.csv,val,0.043871320968992995,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part1.csv,upper,0.15567303281005887,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part1.csv,lower,0.004005597476149365,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part2.csv,population_group_id,1,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part2.csv,population_group_name,All Population,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part2.csv,measure_id,1,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part2.csv,measure_name,Deaths,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part2.csv,location_id,192,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part2.csv,location_name,Southern Sub-Saharan Africa,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part2.csv,sex_id,3,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part2.csv,sex_name,Both,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part2.csv,age_id,13,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part2.csv,age_name,40-44 years,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part2.csv,cause_id,543,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part2.csv,cause_name,Alzheimer's disease and other dementias,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part2.csv,metric_id,1,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part2.csv,metric_name,Number,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part2.csv,year,1990,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part2.csv,val,0.7893546125011156,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part2.csv,upper,2.7887992008304567,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/GBD2021_CKD_ADOD_40plus_table_map_part2.csv,lower,0.0751567402921127,Figure 1; Table 1; Supplementary Tables S2-S4
+data/raw_public/gbd/gbd_figure2_daly_number_rate_global_age_sex.csv,population_group_id,1,Figure 2
+data/raw_public/gbd/gbd_figure2_daly_number_rate_global_age_sex.csv,population_group_name,All Population,Figure 2
+data/raw_public/gbd/gbd_figure2_daly_number_rate_global_age_sex.csv,measure_id,2,Figure 2
+data/raw_public/gbd/gbd_figure2_daly_number_rate_global_age_sex.csv,measure_name,DALYs (Disability-Adjusted Life Years),Figure 2
+data/raw_public/gbd/gbd_figure2_daly_number_rate_global_age_sex.csv,location_id,1,Figure 2
+data/raw_public/gbd/gbd_figure2_daly_number_rate_global_age_sex.csv,location_name,Global,Figure 2
+data/raw_public/gbd/gbd_figure2_daly_number_rate_global_age_sex.csv,sex_id,1,Figure 2
+data/raw_public/gbd/gbd_figure2_daly_number_rate_global_age_sex.csv,sex_name,Male,Figure 2
+data/raw_public/gbd/gbd_figure2_daly_number_rate_global_age_sex.csv,age_id,13,Figure 2
+data/raw_public/gbd/gbd_figure2_daly_number_rate_global_age_sex.csv,age_name,40-44 years,Figure 2
+data/raw_public/gbd/gbd_figure2_daly_number_rate_global_age_sex.csv,cause_id,589,Figure 2
+data/raw_public/gbd/gbd_figure2_daly_number_rate_global_age_sex.csv,cause_name,Chronic kidney disease,Figure 2
+data/raw_public/gbd/gbd_figure2_daly_number_rate_global_age_sex.csv,metric_id,1,Figure 2
+data/raw_public/gbd/gbd_figure2_daly_number_rate_global_age_sex.csv,metric_name,Number,Figure 2
+data/raw_public/gbd/gbd_figure2_daly_number_rate_global_age_sex.csv,year,1990,Figure 2
+data/raw_public/gbd/gbd_figure2_daly_number_rate_global_age_sex.csv,val,653580.6205748691,Figure 2
+data/raw_public/gbd/gbd_figure2_daly_number_rate_global_age_sex.csv,upper,759717.8661615595,Figure 2
+data/raw_public/gbd/gbd_figure2_daly_number_rate_global_age_sex.csv,lower,558659.6571479838,Figure 2
+data/raw_public/gbd/figure3_input_heatmap.csv,population_group_id,1,Figure 3A-B
+data/raw_public/gbd/figure3_input_heatmap.csv,population_group_name,All Population,Figure 3A-B
+data/raw_public/gbd/figure3_input_heatmap.csv,measure_id,2,Figure 3A-B
+data/raw_public/gbd/figure3_input_heatmap.csv,measure_name,DALYs (Disability-Adjusted Life Years),Figure 3A-B
+data/raw_public/gbd/figure3_input_heatmap.csv,location_id,44639,Figure 3A-B
+data/raw_public/gbd/figure3_input_heatmap.csv,location_name,Middle SDI,Figure 3A-B
+data/raw_public/gbd/figure3_input_heatmap.csv,sex_id,1,Figure 3A-B
+data/raw_public/gbd/figure3_input_heatmap.csv,sex_name,Male,Figure 3A-B
+data/raw_public/gbd/figure3_input_heatmap.csv,age_id,13,Figure 3A-B
+data/raw_public/gbd/figure3_input_heatmap.csv,age_name,40-44 years,Figure 3A-B
+data/raw_public/gbd/figure3_input_heatmap.csv,cause_id,543,Figure 3A-B
+data/raw_public/gbd/figure3_input_heatmap.csv,cause_name,Alzheimer's disease and other dementias,Figure 3A-B
+data/raw_public/gbd/figure3_input_heatmap.csv,metric_id,1,Figure 3A-B
+data/raw_public/gbd/figure3_input_heatmap.csv,metric_name,Number,Figure 3A-B
+data/raw_public/gbd/figure3_input_heatmap.csv,year,1990,Figure 3A-B
+data/raw_public/gbd/figure3_input_heatmap.csv,val,2163.1143793822807,Figure 3A-B
+data/raw_public/gbd/figure3_input_heatmap.csv,upper,4371.44009689523,Figure 3A-B
+data/raw_public/gbd/figure3_input_heatmap.csv,lower,876.4017918836923,Figure 3A-B
+data/raw_public/gbd/figure3_input_rate.csv,measure_id,1,Figure 3C-D; Figure S1
+data/raw_public/gbd/figure3_input_rate.csv,measure_name,Deaths,Figure 3C-D; Figure S1
+data/raw_public/gbd/figure3_input_rate.csv,location_id,1,Figure 3C-D; Figure S1
+data/raw_public/gbd/figure3_input_rate.csv,location_name,Global,Figure 3C-D; Figure S1
+data/raw_public/gbd/figure3_input_rate.csv,sex_id,1,Figure 3C-D; Figure S1
+data/raw_public/gbd/figure3_input_rate.csv,sex_name,Male,Figure 3C-D; Figure S1
+data/raw_public/gbd/figure3_input_rate.csv,age_id,27,Figure 3C-D; Figure S1
+data/raw_public/gbd/figure3_input_rate.csv,age_name,Age-standardized,Figure 3C-D; Figure S1
+data/raw_public/gbd/figure3_input_rate.csv,cause_id,589,Figure 3C-D; Figure S1
+data/raw_public/gbd/figure3_input_rate.csv,cause_name,Chronic kidney disease,Figure 3C-D; Figure S1
+data/raw_public/gbd/figure3_input_rate.csv,metric_id,3,Figure 3C-D; Figure S1
+data/raw_public/gbd/figure3_input_rate.csv,metric_name,Rate,Figure 3C-D; Figure S1
+data/raw_public/gbd/figure3_input_rate.csv,year,1990,Figure 3C-D; Figure S1
+data/raw_public/gbd/figure3_input_rate.csv,val,18.126820153759287,Figure 3C-D; Figure S1
+data/raw_public/gbd/figure3_input_rate.csv,upper,21.034669938567745,Figure 3C-D; Figure S1
+data/raw_public/gbd/figure3_input_rate.csv,lower,16.264365728478854,Figure 3C-D; Figure S1
+data/raw_public/gbd/figure4_input_daly.csv,population_group_id,1,Figure 4
+data/raw_public/gbd/figure4_input_daly.csv,population_group_name,All Population,Figure 4
+data/raw_public/gbd/figure4_input_daly.csv,measure_id,2,Figure 4
+data/raw_public/gbd/figure4_input_daly.csv,measure_name,DALYs (Disability-Adjusted Life Years),Figure 4
+data/raw_public/gbd/figure4_input_daly.csv,location_id,1,Figure 4
+data/raw_public/gbd/figure4_input_daly.csv,location_name,Global,Figure 4
+data/raw_public/gbd/figure4_input_daly.csv,sex_id,3,Figure 4
+data/raw_public/gbd/figure4_input_daly.csv,sex_name,Both,Figure 4
+data/raw_public/gbd/figure4_input_daly.csv,age_id,13,Figure 4
+data/raw_public/gbd/figure4_input_daly.csv,age_name,40-44 years,Figure 4
+data/raw_public/gbd/figure4_input_daly.csv,cause_id,589,Figure 4
+data/raw_public/gbd/figure4_input_daly.csv,cause_name,Chronic kidney disease,Figure 4
+data/raw_public/gbd/figure4_input_daly.csv,metric_id,1,Figure 4
+data/raw_public/gbd/figure4_input_daly.csv,metric_name,Number,Figure 4
+data/raw_public/gbd/figure4_input_daly.csv,year,2021,Figure 4
+data/raw_public/gbd/figure4_input_daly.csv,val,2230283.8752093255,Figure 4
+data/raw_public/gbd/figure4_input_daly.csv,upper,2524763.2612015144,Figure 4
+data/raw_public/gbd/figure4_input_daly.csv,lower,1983807.6192241632,Figure 4
+data/raw_public/gbd/figure4_input_population.csv,population_group_id,1,Figure 4
+data/raw_public/gbd/figure4_input_population.csv,population_group_name,All Population,Figure 4
+data/raw_public/gbd/figure4_input_population.csv,measure_id,44,Figure 4
+data/raw_public/gbd/figure4_input_population.csv,measure_name,Population,Figure 4
+data/raw_public/gbd/figure4_input_population.csv,location_id,1,Figure 4
+data/raw_public/gbd/figure4_input_population.csv,location_name,Global,Figure 4
+data/raw_public/gbd/figure4_input_population.csv,sex_id,3,Figure 4
+data/raw_public/gbd/figure4_input_population.csv,sex_name,Both,Figure 4
+data/raw_public/gbd/figure4_input_population.csv,age_id,13,Figure 4
+data/raw_public/gbd/figure4_input_population.csv,age_name,40-44 years,Figure 4
+data/raw_public/gbd/figure4_input_population.csv,metric_id,1,Figure 4
+data/raw_public/gbd/figure4_input_population.csv,metric_name,Number,Figure 4
+data/raw_public/gbd/figure4_input_population.csv,year,1990,Figure 4
+data/raw_public/gbd/figure4_input_population.csv,val,286481634.8785558,Figure 4
+data/raw_public/gbd/figure4_input_population.csv,upper,292686274.6052468,Figure 4
+data/raw_public/gbd/figure4_input_population.csv,lower,280859542.6080742,Figure 4
+data/raw_public/gbd/risk_ckd.csv,population_group_id,1,Figure 6
+data/raw_public/gbd/risk_ckd.csv,population_group_name,All Population,Figure 6
+data/raw_public/gbd/risk_ckd.csv,measure_id,2,Figure 6
+data/raw_public/gbd/risk_ckd.csv,measure_name,DALYs (Disability-Adjusted Life Years),Figure 6
+data/raw_public/gbd/risk_ckd.csv,location_id,1,Figure 6
+data/raw_public/gbd/risk_ckd.csv,location_name,Global,Figure 6
+data/raw_public/gbd/risk_ckd.csv,sex_id,3,Figure 6
+data/raw_public/gbd/risk_ckd.csv,sex_name,Both,Figure 6
+data/raw_public/gbd/risk_ckd.csv,age_id,27,Figure 6
+data/raw_public/gbd/risk_ckd.csv,age_name,Age-standardized,Figure 6
+data/raw_public/gbd/risk_ckd.csv,cause_id,589,Figure 6
+data/raw_public/gbd/risk_ckd.csv,cause_name,Chronic kidney disease,Figure 6
+data/raw_public/gbd/risk_ckd.csv,rei_id,91,Figure 6
+data/raw_public/gbd/risk_ckd.csv,rei_name,Lead exposure,Figure 6
+data/raw_public/gbd/risk_ckd.csv,metric_id,3,Figure 6
+data/raw_public/gbd/risk_ckd.csv,metric_name,Rate,Figure 6
+data/raw_public/gbd/risk_ckd.csv,year,1990,Figure 6
+data/raw_public/gbd/risk_ckd.csv,val,14.716437709760001,Figure 6
+data/raw_public/gbd/risk_ckd.csv,upper,35.68802509562,Figure 6
+data/raw_public/gbd/risk_ckd.csv,lower,-1.8918485928000002,Figure 6
+data/raw_public/gbd/risk_adod.csv,population_group_id,1,Figure 6
+data/raw_public/gbd/risk_adod.csv,population_group_name,All Population,Figure 6
+data/raw_public/gbd/risk_adod.csv,measure_id,2,Figure 6
+data/raw_public/gbd/risk_adod.csv,measure_name,DALYs (Disability-Adjusted Life Years),Figure 6
+data/raw_public/gbd/risk_adod.csv,location_id,9,Figure 6
+data/raw_public/gbd/risk_adod.csv,location_name,Southeast Asia,Figure 6
+data/raw_public/gbd/risk_adod.csv,sex_id,3,Figure 6
+data/raw_public/gbd/risk_adod.csv,sex_name,Both,Figure 6
+data/raw_public/gbd/risk_adod.csv,age_id,27,Figure 6
+data/raw_public/gbd/risk_adod.csv,age_name,Age-standardized,Figure 6
+data/raw_public/gbd/risk_adod.csv,cause_id,543,Figure 6
+data/raw_public/gbd/risk_adod.csv,cause_name,Alzheimer's disease and other dementias,Figure 6
+data/raw_public/gbd/risk_adod.csv,rei_id,105,Figure 6
+data/raw_public/gbd/risk_adod.csv,rei_name,High fasting plasma glucose,Figure 6
+data/raw_public/gbd/risk_adod.csv,metric_id,3,Figure 6
+data/raw_public/gbd/risk_adod.csv,metric_name,Rate,Figure 6
+data/raw_public/gbd/risk_adod.csv,year,1990,Figure 6
+data/raw_public/gbd/risk_adod.csv,val,44.42424076233,Figure 6
+data/raw_public/gbd/risk_adod.csv,upper,122.97822259859,Figure 6
+data/raw_public/gbd/risk_adod.csv,lower,2.3402848599799997,Figure 6
+data/raw_public/gbd/gbd_ckd_adod_asdr_country.csv,population_group_id,1,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_ckd_adod_asdr_country.csv,population_group_name,All Population,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_ckd_adod_asdr_country.csv,measure_id,2,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_ckd_adod_asdr_country.csv,measure_name,DALYs (Disability-Adjusted Life Years),"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_ckd_adod_asdr_country.csv,location_id,50,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_ckd_adod_asdr_country.csv,location_name,Montenegro,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_ckd_adod_asdr_country.csv,sex_id,3,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_ckd_adod_asdr_country.csv,sex_name,Both,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_ckd_adod_asdr_country.csv,age_id,27,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_ckd_adod_asdr_country.csv,age_name,Age-standardized,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_ckd_adod_asdr_country.csv,cause_id,543,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_ckd_adod_asdr_country.csv,cause_name,Alzheimer's disease and other dementias,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_ckd_adod_asdr_country.csv,metric_id,3,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_ckd_adod_asdr_country.csv,metric_name,Rate,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_ckd_adod_asdr_country.csv,year,1990,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_ckd_adod_asdr_country.csv,val,392.2351710381294,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_ckd_adod_asdr_country.csv,upper,838.0059730428841,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_ckd_adod_asdr_country.csv,lower,185.50348157973434,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_population_all_age_country.csv,population_group_id,1,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_population_all_age_country.csv,population_group_name,All Population,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_population_all_age_country.csv,measure_id,44,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_population_all_age_country.csv,measure_name,Population,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_population_all_age_country.csv,location_id,212,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_population_all_age_country.csv,location_name,Mauritania,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_population_all_age_country.csv,sex_id,3,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_population_all_age_country.csv,sex_name,Both,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_population_all_age_country.csv,age_id,22,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_population_all_age_country.csv,age_name,All ages,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_population_all_age_country.csv,metric_id,1,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_population_all_age_country.csv,metric_name,Number,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_population_all_age_country.csv,year,1990,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_population_all_age_country.csv,val,2054615.2504407146,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_population_all_age_country.csv,upper,2226127.7510526585,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/gbd_population_all_age_country.csv,lower,1888068.4057788502,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/IHME_GBD_SDI_2021_SDI_1950_2021_Y2024M05D16.csv,covariate_name_short,sdi,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/IHME_GBD_SDI_2021_SDI_1950_2021_Y2024M05D16.csv,location_id,1,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/IHME_GBD_SDI_2021_SDI_1950_2021_Y2024M05D16.csv,location_name,Global,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/IHME_GBD_SDI_2021_SDI_1950_2021_Y2024M05D16.csv,year_id,1950,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/IHME_GBD_SDI_2021_SDI_1950_2021_Y2024M05D16.csv,age_group_id,22,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/IHME_GBD_SDI_2021_SDI_1950_2021_Y2024M05D16.csv,age_group_name,All Ages,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/IHME_GBD_SDI_2021_SDI_1950_2021_Y2024M05D16.csv,sex_id,3,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/IHME_GBD_SDI_2021_SDI_1950_2021_Y2024M05D16.csv,sex,Both,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/IHME_GBD_SDI_2021_SDI_1950_2021_Y2024M05D16.csv,mean_value,0.369234922984689,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/IHME_GBD_SDI_2021_SDI_1950_2021_Y2024M05D16.csv,lower_value,0.369234922984689,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/IHME_GBD_SDI_2021_SDI_1950_2021_Y2024M05D16.csv,upper_value,0.369234922984689,"Figure 5; Figure S4; Supplementary Tables S6, S13-S15"
+data/raw_public/gbd/apc_daly.csv,population_group_id,1,Figure S2-S3
+data/raw_public/gbd/apc_daly.csv,population_group_name,All Population,Figure S2-S3
+data/raw_public/gbd/apc_daly.csv,measure_id,2,Figure S2-S3
+data/raw_public/gbd/apc_daly.csv,measure_name,DALYs (Disability-Adjusted Life Years),Figure S2-S3
+data/raw_public/gbd/apc_daly.csv,location_id,44634,Figure S2-S3
+data/raw_public/gbd/apc_daly.csv,location_name,High-middle SDI,Figure S2-S3
+data/raw_public/gbd/apc_daly.csv,sex_id,3,Figure S2-S3
+data/raw_public/gbd/apc_daly.csv,sex_name,Both,Figure S2-S3
+data/raw_public/gbd/apc_daly.csv,age_id,13,Figure S2-S3
+data/raw_public/gbd/apc_daly.csv,age_name,40-44 years,Figure S2-S3
+data/raw_public/gbd/apc_daly.csv,cause_id,543,Figure S2-S3
+data/raw_public/gbd/apc_daly.csv,cause_name,Alzheimer's disease and other dementias,Figure S2-S3
+data/raw_public/gbd/apc_daly.csv,metric_id,1,Figure S2-S3
+data/raw_public/gbd/apc_daly.csv,metric_name,Number,Figure S2-S3
+data/raw_public/gbd/apc_daly.csv,year,1994,Figure S2-S3
+data/raw_public/gbd/apc_daly.csv,val,3953.3216754708933,Figure S2-S3
+data/raw_public/gbd/apc_daly.csv,upper,7916.052525161995,Figure S2-S3
+data/raw_public/gbd/apc_daly.csv,lower,1713.6741810295077,Figure S2-S3
+data/raw_public/gbd/apc_population.csv,population_group_id,1,Figure S2-S3
+data/raw_public/gbd/apc_population.csv,population_group_name,All Population,Figure S2-S3
+data/raw_public/gbd/apc_population.csv,measure_id,44,Figure S2-S3
+data/raw_public/gbd/apc_population.csv,measure_name,Population,Figure S2-S3
+data/raw_public/gbd/apc_population.csv,location_id,1,Figure S2-S3
+data/raw_public/gbd/apc_population.csv,location_name,Global,Figure S2-S3
+data/raw_public/gbd/apc_population.csv,sex_id,3,Figure S2-S3
+data/raw_public/gbd/apc_population.csv,sex_name,Both,Figure S2-S3
+data/raw_public/gbd/apc_population.csv,age_id,13,Figure S2-S3
+data/raw_public/gbd/apc_population.csv,age_name,40-44 years,Figure S2-S3
+data/raw_public/gbd/apc_population.csv,metric_id,1,Figure S2-S3
+data/raw_public/gbd/apc_population.csv,metric_name,Number,Figure S2-S3
+data/raw_public/gbd/apc_population.csv,year,1992,Figure S2-S3
+data/raw_public/gbd/apc_population.csv,val,310707130.8592915,Figure S2-S3
+data/raw_public/gbd/apc_population.csv,upper,318463642.34174365,Figure S2-S3
+data/raw_public/gbd/apc_population.csv,lower,303560750.07647127,Figure S2-S3
+data/raw_public/gbd/ecological_correlation_data_fixed.csv,Location,Afghanistan,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_correlation_data_fixed.csv,CKD_ASDR,1343.239771,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_correlation_data_fixed.csv,ADOD_ASDR,577.7165982,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_region_gbd_export.csv,population_group_id,1,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_region_gbd_export.csv,population_group_name,All Population,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_region_gbd_export.csv,measure_id,2,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_region_gbd_export.csv,measure_name,DALYs (Disability-Adjusted Life Years),Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_region_gbd_export.csv,location_id,6,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_region_gbd_export.csv,location_name,China,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_region_gbd_export.csv,sex_id,3,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_region_gbd_export.csv,sex_name,Both,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_region_gbd_export.csv,age_id,27,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_region_gbd_export.csv,age_name,Age-standardized,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_region_gbd_export.csv,cause_id,589,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_region_gbd_export.csv,cause_name,Chronic kidney disease,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_region_gbd_export.csv,metric_id,3,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_region_gbd_export.csv,metric_name,Rate,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_region_gbd_export.csv,year,2021,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_region_gbd_export.csv,val,315.3292024681247,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_region_gbd_export.csv,upper,371.52778950734984,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_region_gbd_export.csv,lower,266.58489210193113,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_sdi_raw.csv,covariate_name_short,sdi,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_sdi_raw.csv,location_id,1,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_sdi_raw.csv,location_name,Global,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_sdi_raw.csv,year_id,1950,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_sdi_raw.csv,age_group_id,22,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_sdi_raw.csv,age_group_name,All Ages,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_sdi_raw.csv,sex_id,3,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_sdi_raw.csv,sex,Both,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_sdi_raw.csv,mean_value,0.369234922984689,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_sdi_raw.csv,lower_value,0.369234922984689,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/ecological_sdi_raw.csv,upper_value,0.369234922984689,Figure S5-S7; Supplementary Tables S11-S12
+data/raw_public/gbd/historical_standard_GBD_ASDR_1990_2021.csv,disease,ADOD,Figure S9; Supplementary Tables S16-S17
+data/raw_public/gbd/historical_standard_GBD_ASDR_1990_2021.csv,cause_name,Alzheimer's disease and other dementias,Figure S9; Supplementary Tables S16-S17
+data/raw_public/gbd/historical_standard_GBD_ASDR_1990_2021.csv,location_name,Global,Figure S9; Supplementary Tables S16-S17
+data/raw_public/gbd/historical_standard_GBD_ASDR_1990_2021.csv,year,1990,Figure S9; Supplementary Tables S16-S17
+data/raw_public/gbd/historical_standard_GBD_ASDR_1990_2021.csv,asdr,445.74688178136586,Figure S9; Supplementary Tables S16-S17
+data/raw_public/gbd/historical_standard_GBD_ASDR_1990_2021.csv,lower,206.0805784245341,Figure S9; Supplementary Tables S16-S17
+data/raw_public/gbd/historical_standard_GBD_ASDR_1990_2021.csv,upper,958.0262573334542,Figure S9; Supplementary Tables S16-S17
+data/processed/gbd/burden_40plus_long_numbers_and_rates.csv,location_name,Afghanistan,Table 1; Supplementary Tables S2-S4
+data/processed/gbd/burden_40plus_long_numbers_and_rates.csv,cause_name,Alzheimer's disease and other dementias,Table 1; Supplementary Tables S2-S4
+data/processed/gbd/burden_40plus_long_numbers_and_rates.csv,disease_short,ADOD,Table 1; Supplementary Tables S2-S4
+data/processed/gbd/burden_40plus_long_numbers_and_rates.csv,measure_short,DALYs,Table 1; Supplementary Tables S2-S4
+data/processed/gbd/burden_40plus_long_numbers_and_rates.csv,year,1990,Table 1; Supplementary Tables S2-S4
+data/processed/gbd/burden_40plus_long_numbers_and_rates.csv,number_40plus,27512.956040349694,Table 1; Supplementary Tables S2-S4
+data/processed/gbd/burden_40plus_long_numbers_and_rates.csv,lower_number_40plus,11391.36745589013,Table 1; Supplementary Tables S2-S4
+data/processed/gbd/burden_40plus_long_numbers_and_rates.csv,upper_number_40plus,66327.88390815121,Table 1; Supplementary Tables S2-S4
+data/processed/gbd/burden_40plus_long_numbers_and_rates.csv,rate_40plus,1269.0492608722295,Table 1; Supplementary Tables S2-S4
+data/processed/gbd/burden_40plus_long_numbers_and_rates.csv,lower_rate_40plus,523.1671110309697,Table 1; Supplementary Tables S2-S4
+data/processed/gbd/burden_40plus_long_numbers_and_rates.csv,upper_rate_40plus,3045.069635424066,Table 1; Supplementary Tables S2-S4
+data/processed/gbd/figure1_country_ASDR_40plus_input.csv,location_name,Afghanistan,Figure 1
+data/processed/gbd/figure1_country_ASDR_40plus_input.csv,cause_name,Alzheimer's disease and other dementias,Figure 1
+data/processed/gbd/figure1_country_ASDR_40plus_input.csv,disease_short,ADOD,Figure 1
+data/processed/gbd/figure1_country_ASDR_40plus_input.csv,measure_short,DALYs,Figure 1
+data/processed/gbd/figure1_country_ASDR_40plus_input.csv,year,2021,Figure 1
+data/processed/gbd/figure1_country_ASDR_40plus_input.csv,rate_40plus,1219.874113166565,Figure 1
+data/processed/gbd/figure1_country_ASDR_40plus_input.csv,lower_rate_40plus,515.7516295614236,Figure 1
+data/processed/gbd/figure1_country_ASDR_40plus_input.csv,upper_rate_40plus,2848.3584734578662,Figure 1
+data/processed/gbd/figure1_country_ASDR_40plus_input.csv,iso3,AFG,Figure 1
+data/processed/gbd/figure2_clean_plot_data.csv,disease,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,location,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,year,1990,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,val,653580.6205748691,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,lower,558659.6571479838,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,upper,759717.8661615595,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,population_group_id,1.0,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,population_group_name,All Population,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,measure_id,2.0,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,measure_name,DALYs (Disability-Adjusted Life Years),Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,location_id,1.0,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,location_name,Global,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,sex_id,1.0,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,sex_name,Male,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,age_id,13.0,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,age_name,40-44 years,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,cause_id,589.0,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,cause_name,Chronic kidney disease,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,metric_id,1.0,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,metric_name,Number,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,plot_value,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,rei_name,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Global,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Andean Latin America,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Australasia,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Caribbean,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Central Asia,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Central Europe,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Central Latin America,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Central Sub-Saharan Africa,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,East Asia,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Eastern Europe,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Eastern Sub-Saharan Africa,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,High-income Asia Pacific,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,High-income North America,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,North Africa and Middle East,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Oceania,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,South Asia,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Southeast Asia,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Southern Latin America,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Southern Sub-Saharan Africa,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Tropical Latin America,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Western Europe,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Western Sub-Saharan Africa,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,1992-1996,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,1997-2001,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,2002-2006,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,2007-2011,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,2012-2016,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,2017-2021,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Disease,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Region,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,"ARIMA Model (p,d,q)",,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,ASDR 2021,,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,2040 Forecast (95% CI),,Figure 2
+data/processed/gbd/figure2_clean_plot_data.csv,Change (%),,Figure 2
+data/processed/gbd/figure2_peak_summary.csv,summary_type,sex_specific,Figure 2
+data/processed/gbd/figure2_peak_summary.csv,cause_name,Alzheimer's disease and other dementias,Figure 2
+data/processed/gbd/figure2_peak_summary.csv,year,1990,Figure 2
+data/processed/gbd/figure2_peak_summary.csv,metric_name,Number,Figure 2
+data/processed/gbd/figure2_peak_summary.csv,sex_name,Female,Figure 2
+data/processed/gbd/figure2_peak_summary.csv,peak_age,80-84 years,Figure 2
+data/processed/gbd/figure2_peak_summary.csv,peak_value,2032701.623442021,Figure 2
+data/processed/gbd/figure2_total_DALYs_40plus_by_cause_year.csv,cause_name,Alzheimer's disease and other dementias,Figure 2
+data/processed/gbd/figure2_total_DALYs_40plus_by_cause_year.csv,year,1990,Figure 2
+data/processed/gbd/figure2_total_DALYs_40plus_by_cause_year.csv,total_DALYs_age40plus_female_plus_male,13572308.009254973,Figure 2
+data/processed/gbd/figure4_decomposition_das_gupta_results.csv,cause_name,Chronic kidney disease,Figure 4
+data/processed/gbd/figure4_decomposition_das_gupta_results.csv,location_name,Global,Figure 4
+data/processed/gbd/figure4_decomposition_das_gupta_results.csv,DALYs_1990,14088896.107670117,Figure 4
+data/processed/gbd/figure4_decomposition_das_gupta_results.csv,DALYs_2021,36659707.73728211,Figure 4
+data/processed/gbd/figure4_decomposition_das_gupta_results.csv,Net change,160.20283957750422,Figure 4
+data/processed/gbd/figure4_decomposition_das_gupta_results.csv,Population growth,120.42593456549164,Figure 4
+data/processed/gbd/figure4_decomposition_das_gupta_results.csv,Population aging,13.446015897325067,Figure 4
+data/processed/gbd/figure4_decomposition_das_gupta_results.csv,Epidemiological change,26.330889114687533,Figure 4
+data/processed/gbd/figure4_decomposition_das_gupta_results.csv,Component sum,160.20283957750422,Figure 4
+data/processed/gbd/figure4_decomposition_das_gupta_results.csv,Check: component sum minus net,0.0,Figure 4
+data/processed/gbd/table_s5_das_gupta_decomposition.csv,Disease,Chronic kidney disease,Supplementary Table S5
+data/processed/gbd/table_s5_das_gupta_decomposition.csv,Region,Global,Supplementary Table S5
+data/processed/gbd/table_s5_das_gupta_decomposition.csv,Population Growth (%),120.43,Supplementary Table S5
+data/processed/gbd/table_s5_das_gupta_decomposition.csv,Population Aging (%),13.45,Supplementary Table S5
+data/processed/gbd/table_s5_das_gupta_decomposition.csv,Epidemiological Change (%),26.33,Supplementary Table S5
+data/processed/gbd/table_s5_das_gupta_decomposition.csv,Net Change (%),160.2,Supplementary Table S5
+data/processed/gbd/table_s6_sii_ci_results.csv,cause,ADOD,Supplementary Table S6; Figure 5
+data/processed/gbd/table_s6_sii_ci_results.csv,year,1990,Supplementary Table S6; Figure 5
+data/processed/gbd/table_s6_sii_ci_results.csv,n_countries,204,Supplementary Table S6; Figure 5
+data/processed/gbd/table_s6_sii_ci_results.csv,mean_asdr_weighted,422.6244922544096,Supplementary Table S6; Figure 5
+data/processed/gbd/table_s6_sii_ci_results.csv,sii,166.65145404597288,Supplementary Table S6; Figure 5
+data/processed/gbd/table_s6_sii_ci_results.csv,sii_lower,-7.175648618087221,Supplementary Table S6; Figure 5
+data/processed/gbd/table_s6_sii_ci_results.csv,sii_upper,256.2216127579318,Supplementary Table S6; Figure 5
+data/processed/gbd/table_s6_sii_ci_results.csv,concentration_index,0.06472711000573683,Supplementary Table S6; Figure 5
+data/processed/gbd/table_s6_sii_ci_results.csv,ci_lower,-0.002555839373036629,Supplementary Table S6; Figure 5
+data/processed/gbd/table_s6_sii_ci_results.csv,ci_upper,0.1074748395235957,Supplementary Table S6; Figure 5
+data/processed/gbd/clean_ASDR_population_SDI_country_1990_2021.csv,location_id,50,Figure 5; Figure S4
+data/processed/gbd/clean_ASDR_population_SDI_country_1990_2021.csv,location_name,Montenegro,Figure 5; Figure S4
+data/processed/gbd/clean_ASDR_population_SDI_country_1990_2021.csv,year,1990,Figure 5; Figure S4
+data/processed/gbd/clean_ASDR_population_SDI_country_1990_2021.csv,cause,ADOD,Figure 5; Figure S4
+data/processed/gbd/clean_ASDR_population_SDI_country_1990_2021.csv,asdr,392.2351710381294,Figure 5; Figure S4
+data/processed/gbd/clean_ASDR_population_SDI_country_1990_2021.csv,lower,185.5034815797343,Figure 5; Figure S4
+data/processed/gbd/clean_ASDR_population_SDI_country_1990_2021.csv,upper,838.0059730428841,Figure 5; Figure S4
+data/processed/gbd/clean_ASDR_population_SDI_country_1990_2021.csv,pop,626191.8897210202,Figure 5; Figure S4
+data/processed/gbd/clean_ASDR_population_SDI_country_1990_2021.csv,sdi,0.674225719793669,Figure 5; Figure S4
+data/processed/gbd/clean_ASDR_population_SDI_country_1990_2021.csv,sdi_group,Middle SDI,Figure 5; Figure S4
+data/processed/gbd/table_s13_top10_frontier_gaps_2021.csv,cause,CKD,Supplementary Table S13
+data/processed/gbd/table_s13_top10_frontier_gaps_2021.csv,location_id,183,Supplementary Table S13
+data/processed/gbd/table_s13_top10_frontier_gaps_2021.csv,location_name,Mauritius,Supplementary Table S13
+data/processed/gbd/table_s13_top10_frontier_gaps_2021.csv,year,2021,Supplementary Table S13
+data/processed/gbd/table_s13_top10_frontier_gaps_2021.csv,sdi,0.718260445552653,Supplementary Table S13
+data/processed/gbd/table_s13_top10_frontier_gaps_2021.csv,sdi_group,High-middle SDI,Supplementary Table S13
+data/processed/gbd/table_s13_top10_frontier_gaps_2021.csv,asdr,2196.1172251985204,Supplementary Table S13
+data/processed/gbd/table_s13_top10_frontier_gaps_2021.csv,frontier_asdr,192.72464104289833,Supplementary Table S13
+data/processed/gbd/table_s13_top10_frontier_gaps_2021.csv,effective_difference,2003.392584155622,Supplementary Table S13
+data/processed/gbd/table_s13_top10_frontier_gaps_2021.csv,effective_ratio,11.395103466347562,Supplementary Table S13
+data/processed/gbd/table_s13_top10_frontier_gaps_2021.csv,pop,1271963.562313405,Supplementary Table S13
+data/processed/gbd/table_s14_frontier_2021_CKD.csv,location_id,183,Supplementary Table S14
+data/processed/gbd/table_s14_frontier_2021_CKD.csv,location_name,Mauritius,Supplementary Table S14
+data/processed/gbd/table_s14_frontier_2021_CKD.csv,year,2021,Supplementary Table S14
+data/processed/gbd/table_s14_frontier_2021_CKD.csv,cause,CKD,Supplementary Table S14
+data/processed/gbd/table_s14_frontier_2021_CKD.csv,asdr,2196.1172251985204,Supplementary Table S14
+data/processed/gbd/table_s14_frontier_2021_CKD.csv,lower,2043.1069884658589,Supplementary Table S14
+data/processed/gbd/table_s14_frontier_2021_CKD.csv,upper,2318.871876348158,Supplementary Table S14
+data/processed/gbd/table_s14_frontier_2021_CKD.csv,pop,1271963.562313405,Supplementary Table S14
+data/processed/gbd/table_s14_frontier_2021_CKD.csv,sdi,0.718260445552653,Supplementary Table S14
+data/processed/gbd/table_s14_frontier_2021_CKD.csv,sdi_group,High-middle SDI,Supplementary Table S14
+data/processed/gbd/table_s14_frontier_2021_CKD.csv,frontier_asdr,192.72464104289833,Supplementary Table S14
+data/processed/gbd/table_s14_frontier_2021_CKD.csv,effective_difference,2003.392584155622,Supplementary Table S14
+data/processed/gbd/table_s14_frontier_2021_CKD.csv,effective_ratio,11.395103466347562,Supplementary Table S14
+data/processed/gbd/table_s15_frontier_2021_ADOD.csv,location_id,171,Supplementary Table S15
+data/processed/gbd/table_s15_frontier_2021_ADOD.csv,location_name,Democratic Republic of the Congo,Supplementary Table S15
+data/processed/gbd/table_s15_frontier_2021_ADOD.csv,year,2021,Supplementary Table S15
+data/processed/gbd/table_s15_frontier_2021_ADOD.csv,cause,ADOD,Supplementary Table S15
+data/processed/gbd/table_s15_frontier_2021_ADOD.csv,asdr,600.2427727393716,Supplementary Table S15
+data/processed/gbd/table_s15_frontier_2021_ADOD.csv,lower,256.0608015037492,Supplementary Table S15
+data/processed/gbd/table_s15_frontier_2021_ADOD.csv,upper,1393.3240226372343,Supplementary Table S15
+data/processed/gbd/table_s15_frontier_2021_ADOD.csv,pop,90017763.65563431,Supplementary Table S15
+data/processed/gbd/table_s15_frontier_2021_ADOD.csv,sdi,0.38317984920136,Supplementary Table S15
+data/processed/gbd/table_s15_frontier_2021_ADOD.csv,sdi_group,Low SDI,Supplementary Table S15
+data/processed/gbd/table_s15_frontier_2021_ADOD.csv,frontier_asdr,297.5537899042573,Supplementary Table S15
+data/processed/gbd/table_s15_frontier_2021_ADOD.csv,effective_difference,302.6889828351143,Supplementary Table S15
+data/processed/gbd/table_s15_frontier_2021_ADOD.csv,effective_ratio,2.0172580323460485,Supplementary Table S15
+data/processed/gbd/forecast_standard_GBD_ASDR_2022_2040.csv,disease,ADOD,Figure S9; Supplementary Table S17
+data/processed/gbd/forecast_standard_GBD_ASDR_2022_2040.csv,location_name,Global,Figure S9; Supplementary Table S17
+data/processed/gbd/forecast_standard_GBD_ASDR_2022_2040.csv,year,2022,Figure S9; Supplementary Table S17
+data/processed/gbd/forecast_standard_GBD_ASDR_2022_2040.csv,projected_asdr,450.9848484967211,Figure S9; Supplementary Table S17
+data/processed/gbd/forecast_standard_GBD_ASDR_2022_2040.csv,lower_95,448.6284296613959,Figure S9; Supplementary Table S17
+data/processed/gbd/forecast_standard_GBD_ASDR_2022_2040.csv,upper_95,453.3412673320463,Figure S9; Supplementary Table S17
+data/processed/gbd/forecast_standard_GBD_ASDR_2022_2040.csv,model,"ARIMA(0,1,0)",Figure S9; Supplementary Table S17
+data/processed/gbd/table_s16_arima_model_diagnostics.csv,disease,ADOD,Supplementary Table S16
+data/processed/gbd/table_s16_arima_model_diagnostics.csv,location_name,Global,Supplementary Table S16
+data/processed/gbd/table_s16_arima_model_diagnostics.csv,model,"ARIMA(0,1,0)",Supplementary Table S16
+data/processed/gbd/table_s16_arima_model_diagnostics.csv,aic,101.25787564891071,Supplementary Table S16
+data/processed/gbd/table_s16_arima_model_diagnostics.csv,aicc,101.39580668339347,Supplementary Table S16
+data/processed/gbd/table_s16_arima_model_diagnostics.csv,bic,102.69186285339586,Supplementary Table S16
+data/processed/gbd/table_s16_arima_model_diagnostics.csv,log_likelihood,-49.628937824455356,Supplementary Table S16
+data/processed/gbd/table_s16_arima_model_diagnostics.csv,rmse,1.183341926827207,Supplementary Table S16
+data/processed/gbd/table_s16_arima_model_diagnostics.csv,mae,0.5844349745130888,Supplementary Table S16
+data/processed/gbd/table_s16_arima_model_diagnostics.csv,mape,0.13060609571987164,Supplementary Table S16
+data/processed/gbd/table_s16_arima_model_diagnostics.csv,ljung_box_p,0.9994974921914989,Supplementary Table S16
+data/processed/gbd/table_s17_projected_standard_GBD_ASDR_2040.csv,disease,ADOD,Supplementary Table S17
+data/processed/gbd/table_s17_projected_standard_GBD_ASDR_2040.csv,location_name,Global,Supplementary Table S17
+data/processed/gbd/table_s17_projected_standard_GBD_ASDR_2040.csv,asdr_2021,450.9848484967211,Supplementary Table S17
+data/processed/gbd/table_s17_projected_standard_GBD_ASDR_2040.csv,lower_2021,212.68712052278832,Supplementary Table S17
+data/processed/gbd/table_s17_projected_standard_GBD_ASDR_2040.csv,upper_2021,950.1620738986136,Supplementary Table S17
+data/processed/gbd/table_s17_projected_standard_GBD_ASDR_2040.csv,projected_asdr_2040,450.9848484967211,Supplementary Table S17
+data/processed/gbd/table_s17_projected_standard_GBD_ASDR_2040.csv,lower_95_2040,440.7134569248827,Supplementary Table S17
+data/processed/gbd/table_s17_projected_standard_GBD_ASDR_2040.csv,upper_95_2040,461.2562400685595,Supplementary Table S17
+data/processed/gbd/table_s17_projected_standard_GBD_ASDR_2040.csv,model,"ARIMA(0,1,0)",Supplementary Table S17
+data/processed/gbd/table_s17_projected_standard_GBD_ASDR_2040.csv,percent_change_2021_2040,0,Supplementary Table S17
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,SEQN,62161,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,SDDSRVYR,7,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,RIDSTATR,2,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,RIDAGEYR,22,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,RIAGENDR,1,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,RIDRETH1,3,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,RIDRETH3,3,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,DMDEDUC2,3,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,INDFMPIR,3.15,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,WTMEC2YR,104236.582554,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,SDMVPSU,1,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,SDMVSTRA,91,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,CFASTAT,NA,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,CFDCCS,NA,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,CFDAPP,NA,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,CFDDPP,NA,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,CFDCST1,NA,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,CFDCST2,NA,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,CFDCST3,NA,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,CFDCSR,NA,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,CFDAST,NA,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,CFDDS,NA,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,LBXSCR,0.91,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,LBDSCRSI,80.44,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,URXUMA,5.2,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,URXUMS,5.2,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,URXUCR,134,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,URXCRS,11845.6,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,URDACT,3.88,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,BMXBMI,23.3,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,BPXSY1,110,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,BPXSY2,104,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,BPXSY3,118,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,BPXSY4,NA,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,BPXDI1,82,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,BPXDI2,68,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,BPXDI3,74,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,BPXDI4,NA,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,BPQ020,2,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,BPQ040A,NA,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,BPQ050A,NA,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,DIQ010,2,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,SMQ020,2,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,SMQ040,NA,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,MCQ160F,2,NHANES analysis
+data/processed/nhanes/NHANES_2011_2014_raw_merged.csv,cycle,2011-2012,NHANES analysis
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,SEQN,62174,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,SDDSRVYR,7,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,RIDSTATR,2,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,RIDAGEYR,80,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,RIAGENDR,1,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,RIDRETH1,3,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,RIDRETH3,3,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,DMDEDUC2,5,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,INDFMPIR,4.3,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,WTMEC2YR,27335.895242,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,SDMVPSU,3,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,SDMVSTRA,90,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,CFASTAT,1,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,CFDCCS,1,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,CFDAPP,1,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,CFDDPP,1,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,CFDCST1,3,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,CFDCST2,6,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,CFDCST3,7,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,CFDCSR,5,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,CFDAST,18,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,CFDDS,33,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,LBXSCR,0.87,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,LBDSCRSI,76.91,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,URXUMA,2.7,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,URXUMS,2.7,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,URXUCR,87,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,URXCRS,7690.8,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,URDACT,3.1,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,BMXBMI,33.9,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,BPXSY1,NA,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,BPXSY2,96,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,BPXSY3,98,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,BPXSY4,100,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,BPXDI1,NA,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,BPXDI2,38,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,BPXDI3,40,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,BPXDI4,36,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,BPQ020,1,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,BPQ040A,1,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,BPQ050A,1,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,DIQ010,2,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,SMQ020,2,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,SMQ040,NA,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,MCQ160F,2,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,cycle,2011-2012,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,WTMEC4YR,13667.947621,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,age,80,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,sex,Male,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,female,0,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,race_ethnicity,Non-Hispanic White,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,education,College graduate or above,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,pir,4.3,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,bmi,33.9,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,serum_creatinine,0.87,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,uacr,3.1,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,kappa,0.9,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,alpha,-0.302,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,egfr,87.22764766967676,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,low_egfr,0,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,albuminuria,0,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,ckd,0,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,ckd_both_measured,0,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,ckd_any_marker_previous,0,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,egfr10,8.722764766967675,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,mean_sbp_2to4,98,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,mean_dbp_2to4,38,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,mean_sbp_all,98,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,mean_dbp_all,38,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,mean_sbp,98,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,mean_dbp,38,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,bp_told,1,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,bp_med,1,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,hypertension,1,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,diabetes,0,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,smoking,Never,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,stroke,0,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,cerad_trial1,3,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,cerad_trial2,6,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,cerad_trial3,7,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,cerad_immediate,16,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,cerad_delayed,5,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,animal_fluency,18,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,dsst,33,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,z_dsst,-1.111597556301113,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,z_animal,0.02148885399775869,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,z_cerad_immediate,-0.7390353495087304,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,z_cerad_delayed,-0.48297398581561135,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,n_cog_domains,4,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,global_cognition_raw,-0.578029509406924,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,global_cognition_z,-0.7104587612216513,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,low_dsst,1,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,low_animal,0,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,low_cerad_immediate,1,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/NHANES_CKD_Cognition_2011_2014_revised.csv,low_cerad_delayed,1,Table 2; Supplementary Tables S7-S10; Figure S8
+data/processed/nhanes/weighted_cognitive_means_by_ckd.csv,outcome,dsst,Supplementary Table S7
+data/processed/nhanes/weighted_cognitive_means_by_ckd.csv,outcome_label,Digit Symbol Substitution Test,Supplementary Table S7
+data/processed/nhanes/weighted_cognitive_means_by_ckd.csv,ckd,0,Supplementary Table S7
+data/processed/nhanes/weighted_cognitive_means_by_ckd.csv,mean,55.08319463008553,Supplementary Table S7
+data/processed/nhanes/weighted_cognitive_means_by_ckd.csv,se,0.6540202315689891,Supplementary Table S7
+data/processed/nhanes/weighted_cognitive_means_by_ckd.csv,lower_95ci,53.801338531049765,Supplementary Table S7
+data/processed/nhanes/weighted_cognitive_means_by_ckd.csv,upper_95ci,56.36505072912129,Supplementary Table S7
+data/processed/nhanes/weighted_cognitive_means_by_ckd.csv,n_unweighted,1883,Supplementary Table S7
+data/processed/nhanes/survey_weighted_regression_ckd_cognition.csv,outcome,dsst,Table 2; Figure S8A
+data/processed/nhanes/survey_weighted_regression_ckd_cognition.csv,model,Model 1: age + sex,Table 2; Figure S8A
+data/processed/nhanes/survey_weighted_regression_ckd_cognition.csv,exposure,ckd,Table 2; Figure S8A
+data/processed/nhanes/survey_weighted_regression_ckd_cognition.csv,beta,-6.384618011361266,Table 2; Figure S8A
+data/processed/nhanes/survey_weighted_regression_ckd_cognition.csv,se,0.9115821259659526,Table 2; Figure S8A
+data/processed/nhanes/survey_weighted_regression_ckd_cognition.csv,lower_95ci,-8.24901279662518,Table 2; Figure S8A
+data/processed/nhanes/survey_weighted_regression_ckd_cognition.csv,upper_95ci,-4.520223226097352,Table 2; Figure S8A
+data/processed/nhanes/survey_weighted_regression_ckd_cognition.csv,p_value,1.0590606335317587e-7,Table 2; Figure S8A
+data/processed/nhanes/survey_weighted_regression_ckd_cognition.csv,n_unweighted,2856,Table 2; Figure S8A
+data/processed/nhanes/survey_weighted_regression_ckd_cognition.csv,q_value,5.295303167658793e-7,Table 2; Figure S8A
+data/processed/nhanes/standardized_linear_model3_results.csv,outcome,z_dsst,Figure S8A
+data/processed/nhanes/standardized_linear_model3_results.csv,model,"Model 3: fully adjusted, standardized outcomes",Figure S8A
+data/processed/nhanes/standardized_linear_model3_results.csv,exposure,ckd,Figure S8A
+data/processed/nhanes/standardized_linear_model3_results.csv,beta,-0.18299935078736235,Figure S8A
+data/processed/nhanes/standardized_linear_model3_results.csv,se,0.038460733731769045,Figure S8A
+data/processed/nhanes/standardized_linear_model3_results.csv,lower_95ci,-0.26608871444603743,Figure S8A
+data/processed/nhanes/standardized_linear_model3_results.csv,upper_95ci,-0.09990998712868727,Figure S8A
+data/processed/nhanes/standardized_linear_model3_results.csv,p_value,3.7395536727600413e-4,Figure S8A
+data/processed/nhanes/standardized_linear_model3_results.csv,n_unweighted,2573,Figure S8A
+data/processed/nhanes/standardized_linear_model3_results.csv,q_value,0.0018697768363800207,Figure S8A
+data/processed/nhanes/sensitivity_results_ckd_cognition.csv,outcome,dsst,Supplementary Table S8
+data/processed/nhanes/sensitivity_results_ckd_cognition.csv,model,"Sensitivity: eGFR per 10 mL/min/1.73 m2 higher, fully adjusted",Supplementary Table S8
+data/processed/nhanes/sensitivity_results_ckd_cognition.csv,exposure,egfr10,Supplementary Table S8
+data/processed/nhanes/sensitivity_results_ckd_cognition.csv,beta,0.532700110784369,Supplementary Table S8
+data/processed/nhanes/sensitivity_results_ckd_cognition.csv,se,0.1965650059244211,Supplementary Table S8
+data/processed/nhanes/sensitivity_results_ckd_cognition.csv,lower_95ci,0.10804723302782665,Supplementary Table S8
+data/processed/nhanes/sensitivity_results_ckd_cognition.csv,upper_95ci,0.9573529885409113,Supplementary Table S8
+data/processed/nhanes/sensitivity_results_ckd_cognition.csv,p_value,0.01784871274549721,Supplementary Table S8
+data/processed/nhanes/sensitivity_results_ckd_cognition.csv,n_unweighted,2559,Supplementary Table S8
+data/processed/nhanes/sensitivity_results_ckd_cognition.csv,q_value,0.04462178186374302,Supplementary Table S8
+data/processed/nhanes/binary_low_cognition_results.csv,outcome,low_dsst,Supplementary Table S9; Figure S8B
+data/processed/nhanes/binary_low_cognition_results.csv,model,Model 3: fully adjusted logistic model,Supplementary Table S9; Figure S8B
+data/processed/nhanes/binary_low_cognition_results.csv,exposure,ckd,Supplementary Table S9; Figure S8B
+data/processed/nhanes/binary_low_cognition_results.csv,OR,1.6829086876980994,Supplementary Table S9; Figure S8B
+data/processed/nhanes/binary_low_cognition_results.csv,lower_95ci,1.1292695515629394,Supplementary Table S9; Figure S8B
+data/processed/nhanes/binary_low_cognition_results.csv,upper_95ci,2.5079766360563993,Supplementary Table S9; Figure S8B
+data/processed/nhanes/binary_low_cognition_results.csv,p_value,0.014501446131812286,Supplementary Table S9; Figure S8B
+data/processed/nhanes/binary_low_cognition_results.csv,n_unweighted,2573,Supplementary Table S9; Figure S8B
+data/processed/nhanes/binary_low_cognition_results.csv,q_value,0.029002892263624572,Supplementary Table S9; Figure S8B
+data/processed/nhanes/NHANES_weighted_low_cognition_cutoffs.csv,outcome,DSST,Supplementary Table S10
+data/processed/nhanes/NHANES_weighted_low_cognition_cutoffs.csv,variable,dsst,Supplementary Table S10
+data/processed/nhanes/NHANES_weighted_low_cognition_cutoffs.csv,weighted_q25_cutoff,40,Supplementary Table S10
+data/processed/nhanes/NHANES_revision_diagnostics.csv,item,Adults aged >=60 with MEC weights/design variables,NHANES analysis
+data/processed/nhanes/NHANES_revision_diagnostics.csv,value,3472,NHANES analysis
+data/processed/nhanes/main_table2_model3_linear_publication.csv,Cognitive outcome,Digit Symbol Substitution Test,Table 2
+data/processed/nhanes/main_table2_model3_linear_publication.csv,Model,Model 3: fully adjusted,Table 2
+data/processed/nhanes/main_table2_model3_linear_publication.csv,Exposure,ckd,Table 2
+data/processed/nhanes/main_table2_model3_linear_publication.csv,beta,-3.10,Table 2
+data/processed/nhanes/main_table2_model3_linear_publication.csv,SE,0.65,Table 2
+data/processed/nhanes/main_table2_model3_linear_publication.csv,95% CI,-4.51 to -1.69,Table 2
+data/processed/nhanes/main_table2_model3_linear_publication.csv,Nominal P value,<0.001,Table 2
+data/processed/nhanes/main_table2_model3_linear_publication.csv,FDR q value,0.002,Table 2
+data/processed/nhanes/main_table2_model3_linear_publication.csv,Unweighted n,2573,Table 2
+data/processed/nhanes/table_s7_weighted_cognitive_means_publication.csv,Cognitive outcome,Digit Symbol Substitution Test,Supplementary Table S7
+data/processed/nhanes/table_s7_weighted_cognitive_means_publication.csv,CKD status,No CKD phenotype,Supplementary Table S7
+data/processed/nhanes/table_s7_weighted_cognitive_means_publication.csv,Weighted mean,55.08,Supplementary Table S7
+data/processed/nhanes/table_s7_weighted_cognitive_means_publication.csv,SE,0.65,Supplementary Table S7
+data/processed/nhanes/table_s7_weighted_cognitive_means_publication.csv,95% CI,53.80 to 56.37,Supplementary Table S7
+data/processed/nhanes/table_s7_weighted_cognitive_means_publication.csv,Unweighted n,1883,Supplementary Table S7
+data/processed/nhanes/table_s8_sensitivity_publication.csv,Cognitive outcome,Digit Symbol Substitution Test,Supplementary Table S8
+data/processed/nhanes/table_s8_sensitivity_publication.csv,Sensitivity analysis,"Sensitivity: eGFR per 10 mL/min/1.73 m2 higher, fully adjusted",Supplementary Table S8
+data/processed/nhanes/table_s8_sensitivity_publication.csv,Exposure,eGFR per 10 mL/min/1.73 m2 higher,Supplementary Table S8
+data/processed/nhanes/table_s8_sensitivity_publication.csv,beta,0.53,Supplementary Table S8
+data/processed/nhanes/table_s8_sensitivity_publication.csv,SE,0.20,Supplementary Table S8
+data/processed/nhanes/table_s8_sensitivity_publication.csv,95% CI,0.11 to 0.96,Supplementary Table S8
+data/processed/nhanes/table_s8_sensitivity_publication.csv,Nominal P value,0.018,Supplementary Table S8
+data/processed/nhanes/table_s8_sensitivity_publication.csv,FDR q value,0.045,Supplementary Table S8
+data/processed/nhanes/table_s8_sensitivity_publication.csv,Unweighted n,2559,Supplementary Table S8
+data/processed/nhanes/table_s9_binary_low_cognition_publication.csv,Binary outcome,Low DSST,Supplementary Table S9
+data/processed/nhanes/table_s9_binary_low_cognition_publication.csv,Model,Model 3: fully adjusted logistic model,Supplementary Table S9
+data/processed/nhanes/table_s9_binary_low_cognition_publication.csv,Exposure,ckd,Supplementary Table S9
+data/processed/nhanes/table_s9_binary_low_cognition_publication.csv,OR,1.68,Supplementary Table S9
+data/processed/nhanes/table_s9_binary_low_cognition_publication.csv,95% CI,1.13 to 2.51,Supplementary Table S9
+data/processed/nhanes/table_s9_binary_low_cognition_publication.csv,Nominal P value,0.015,Supplementary Table S9
+data/processed/nhanes/table_s9_binary_low_cognition_publication.csv,FDR q value,0.029,Supplementary Table S9
+data/processed/nhanes/table_s9_binary_low_cognition_publication.csv,Unweighted n,2573,Supplementary Table S9
+tables/final/supplementary_Table_S1.csv,"Table S1. GBD extraction parameters, cause definitions, risk factor availability, and SDI/projection inputs.",Section,Table S1
+tables/final/supplementary_Table_S2.csv,"Supplementary Table S2. Regional and SDI-specific disability-adjusted life-year burden of chronic kidney disease among adults aged 40 years and older, 1990 and 2021.",Location,Table S2
+tables/final/supplementary_Table_S3.csv,"Supplementary Table S3. Regional and SDI-specific disability-adjusted life-year burden of Alzheimer’s disease and other dementias among adults aged 40 years and older, 1990 and 2021.",Location,Table S3
+tables/final/supplementary_Table_S4.csv,"Table S4. Detailed incidence, prevalence, and death estimates for CKD and ADOD in 1990 and 2021, globally, across SDI groups, and across 21 GBD regions.",Disease,Table S4
+tables/final/supplementary_Table_S5.csv,"Table S5. Order-averaged Das Gupta decomposition results for changes in DALYs in CKD and ADOD by SDI group, 1990–2021.",Disease,Table S5
+tables/final/supplementary_Table_S6.csv,Table S6. Cross-country socioeconomic inequality analyses of CKD and ADOD standard GBD age-standardized DALY rates in 1990 and 2021.,Disease,Table S6
+tables/final/supplementary_Table_S7.csv,"Supplementary Table S7. Survey-weighted cognitive performance by single-visit CKD phenotype among NHANES participants aged ≥60 years, 2011–2014.",Cognitive outcome,Table S7
+tables/final/supplementary_Table_S8.csv,Supplementary Table S8. Sensitivity analyses of kidney-function measures and cognitive performance in NHANES 2011–2014.,Cognitive outcome,Table S8
+tables/final/supplementary_Table_S9.csv,Supplementary Table S9. Secondary survey-weighted logistic regression analyses for low cognitive performance in NHANES 2011–2014.,Binary outcome,Table S9
+tables/final/supplementary_Table_S10.csv,"Supplementary Table S10. NHANES sample derivation, variable definitions, and low-cognition cutoffs for the secondary kidney–cognition analysis, 2011–2014.",Panel A. Sample derivation and analytic sample sizes,Table S10
+tables/final/supplementary_Table_S11.csv,Table S11. Regional ecological robustness analyses for the association between CKD and ADOD burden across 21 GBD geographic regions in 2021,,Table S11
+tables/final/supplementary_Table_S12.csv,Table S12. Country-level ecological sensitivity analyses for the association between CKD and ADOD burden across 204 countries and territories in 2021,Outcome,Table S12
+tables/final/supplementary_Table_S13.csv,Table S13. Top 10 SDI-specific frontier gaps for CKD and ADOD standard GBD age-standardized DALY rates in 2021.,Disease,Table S13
+tables/final/supplementary_Table_S14.csv,Table S14. Country-level SDI-based frontier gaps for CKD standard GBD age-standardized DALY rates in 2021.,Rank,Table S14
+tables/final/supplementary_Table_S15.csv,Table S15. Country-level SDI-based frontier gaps for ADOD standard GBD age-standardized DALY rates in 2021.,Rank,Table S15
+tables/final/supplementary_Table_S16.csv,"Table S16. ARIMA model specifications, in-sample fit metrics, and residual diagnostics based on standard GBD ASDR series.",Disease,Table S16
+tables/final/supplementary_Table_S17.csv,Supplementary Table S17. Exploratory ARIMA-based extensions of standard GBD age-standardised DALY rates for CKD and ADOD through 2040.,Region,Table S17
+tables/final/main_table_1.csv,Disease,CKD,Main Table 1
+tables/final/main_table_1.csv,Location,Global,Main Table 1
+tables/final/main_table_1.csv,"DALYs, 1990 No. (95% UI)","14,088,896 (12,618,336–15,935,711)",Main Table 1
+tables/final/main_table_1.csv,"DALYs, 2021 No. (95% UI)","36,659,708 (32,812,846–40,795,148)",Main Table 1
+tables/final/main_table_1.csv,"Standard GBD ASDR, 1990",479·85 (439·18–523·79),Main Table 1
+tables/final/main_table_1.csv,"Standard GBD ASDR, 2021",529·62 (486·25–577·42),Main Table 1
+tables/final/main_table_1.csv,"ASDR change, %",10·37,Main Table 1
+tables/final/main_table_2.csv,Cognitive outcome,Digit Symbol Substitution Test,Main Table 2
+tables/final/main_table_2.csv,n,"2,573",Main Table 2
+tables/final/main_table_2.csv,β for CKD vs no CKD,−3·10,Main Table 2
+tables/final/main_table_2.csv,SE,0·65,Main Table 2
+tables/final/main_table_2.csv,95% CI,−4·51 to −1·69,Main Table 2
+tables/final/main_table_2.csv,Nominal P value,<0·001,Main Table 2
+tables/final/main_table_2.csv,FDR q value,0·002,Main Table 2

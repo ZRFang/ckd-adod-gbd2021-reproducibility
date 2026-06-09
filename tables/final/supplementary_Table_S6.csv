@@ -1,0 +1,11 @@
+﻿Table S6. Cross-country socioeconomic inequality analyses of CKD and ADOD standard GBD age-standardized DALY rates in 1990 and 2021.,,,,,,,,,
+Disease,Year,Countries/territories,Population-weighted mean ASDR,SII,SII 95% CI lower,SII 95% CI upper,Concentration index,CI 95% CI lower,CI 95% CI upper
+CKD,1990,204,534.3,-514.96,-922.5,-259.37,-0.158,-0.27,-0.08
+CKD,2021,204,603.11,-607.93,-899.05,-248.45,-0.166,-0.253,-0.065
+ADOD,1990,204,422.62,166.65,-7.18,256.22,0.065,-0.003,0.107
+ADOD,2021,204,424.84,155.6,12.85,225.97,0.06,0.005,0.086
+,,,,,,,,,
+Notes,,,,,,,,,
+"SII, slope index of inequality; CI, concentration index; ASDR, age-standardized DALY rate.",,,,,,,,,
+Negative SII or CI values indicate concentration of standardized burden among lower-SDI countries; positive values indicate concentration among higher-SDI countries.,,,,,,,,,
+All ASDRs are standard GBD age-standardized DALY rates and were not re-standardized within the ≥40-year population.,,,,,,,,,

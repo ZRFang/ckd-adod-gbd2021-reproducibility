@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+title: "Reproducibility package for CKD-ADOD GBD 2021 comparative analysis"
+message: "If you use this repository, please cite the associated manuscript and Zenodo DOI."
+type: dataset
+authors:
+  - family-names: Fang
+    given-names: Zi-Ru
+  - family-names: Ma
+    given-names: Si-Chao
+  - family-names: Zhang
+    given-names: Ying
+  - family-names: Cheng
+    given-names: Guang-Yu
+  - family-names: Li
+    given-names: Fan
+  - family-names: Liu
+    given-names: Hong-Kai
+  - family-names: Wang
+    given-names: Zi-Kun
+  - family-names: Cui
+    given-names: Hui-Jing
+  - family-names: Wang
+    given-names: Hong-An
+  - family-names: Hu
+    given-names: Jing
+  - family-names: Zhang
+    given-names: Shou-Lin
+  - family-names: Xu
+    given-names: Peng
+keywords:
+  - chronic kidney disease
+  - Alzheimer disease and other dementias
+  - Global Burden of Disease
+  - NHANES
+  - reproducibility
+license: CC-BY-4.0
+repository-code: "https://github.com/ZRFang/ckd-adod-gbd2021-reproducibility"
+version: "1.0.0"
+date-released: "2026-06-09"

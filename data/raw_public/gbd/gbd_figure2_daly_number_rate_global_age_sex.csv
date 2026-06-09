@@ -1,0 +1,289 @@
+population_group_id,population_group_name,measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year,val,upper,lower
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,13,40-44 years,589,Chronic kidney disease,1,Number,1990,653580.6205748691,759717.8661615595,558659.6571479838
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,589,Chronic kidney disease,1,Number,1990,525038.7331467267,598813.6202951409,461132.3192842016
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,13,40-44 years,589,Chronic kidney disease,1,Number,1990,1178619.3537215968,1337677.4666014537,1035286.1166116747
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,13,40-44 years,589,Chronic kidney disease,3,Rate,1990,446.8738574897908,519.4432680040554,381.9733758232592
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,589,Chronic kidney disease,3,Rate,1990,374.4246883489497,427.03630990107695,328.85064288650176
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,13,40-44 years,589,Chronic kidney disease,3,Rate,1990,411.4118359528463,466.93306088137797,361.379575710167
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,14,45-49 years,589,Chronic kidney disease,1,Number,1990,666953.1246420183,780074.4101717845,565995.0913722565
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,589,Chronic kidney disease,1,Number,1990,549675.0297142718,619352.0955930583,487703.8236259171
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,14,45-49 years,589,Chronic kidney disease,1,Number,1990,1216628.1543562913,1376011.630557403,1083292.2365836464
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,14,45-49 years,589,Chronic kidney disease,3,Rate,1990,563.329644111183,658.875449602515,478.05730509553484
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,589,Chronic kidney disease,3,Rate,1990,483.0156302402752,544.2429192190549,428.5597071086089
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,14,45-49 years,589,Chronic kidney disease,3,Rate,1990,523.9671715802536,592.6091053730078,466.543180975372
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,15,50-54 years,589,Chronic kidney disease,1,Number,1990,844500.2548224683,981382.166340823,723782.3734473618
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,15,50-54 years,589,Chronic kidney disease,1,Number,1990,686733.2526022805,765317.4190651865,615049.6817900728
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,15,50-54 years,589,Chronic kidney disease,1,Number,1990,1531233.507424749,1715155.5491116326,1390750.882867617
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,15,50-54 years,589,Chronic kidney disease,3,Rate,1990,784.4530454017557,911.6021276404103,672.3186687234942
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,15,50-54 years,589,Chronic kidney disease,3,Rate,1990,654.5502748310726,729.4516831446368,586.226073551748
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,15,50-54 years,589,Chronic kidney disease,3,Rate,1990,720.3382129884645,806.8606631539757,654.2509687904155
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,16,55-59 years,589,Chronic kidney disease,1,Number,1990,949215.1620374805,1104277.696291834,803416.8797157698
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,16,55-59 years,589,Chronic kidney disease,1,Number,1990,783687.4667353212,886557.644274981,700709.6586808553
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,16,55-59 years,589,Chronic kidney disease,1,Number,1990,1732902.6287728003,1960291.2054763713,1560508.5558881545
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,16,55-59 years,589,Chronic kidney disease,3,Rate,1990,1021.8917479782345,1188.8266332522862,864.930431374156
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,16,55-59 years,589,Chronic kidney disease,3,Rate,1990,848.9558357669621,960.3934193134817,759.0673312583388
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,16,55-59 years,589,Chronic kidney disease,3,Rate,1990,935.6927720143237,1058.4728083114749,842.6073988041105
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,17,60-64 years,589,Chronic kidney disease,1,Number,1990,1016895.5688770415,1193297.917044778,881179.2468213176
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,17,60-64 years,589,Chronic kidney disease,1,Number,1990,834737.5369764351,952687.349853438,744093.6734666454
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,17,60-64 years,589,Chronic kidney disease,1,Number,1990,1851633.1058534754,2101728.4266150165,1657075.2129763318
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,17,60-64 years,589,Chronic kidney disease,3,Rate,1990,1294.6479264056193,1519.2323785934113,1121.8623815508315
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,17,60-64 years,589,Chronic kidney disease,3,Rate,1990,1017.1895190369368,1160.9201027428458,906.7332572266148
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,17,60-64 years,589,Chronic kidney disease,3,Rate,1990,1152.8808322365583,1308.5974807597188,1031.7434077925268
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,18,65-69 years,589,Chronic kidney disease,1,Number,1990,939741.7387478576,1097958.7848118232,816247.2726950028
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,18,65-69 years,589,Chronic kidney disease,1,Number,1990,839063.8755756285,951366.9569678573,750547.9381071558
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,18,65-69 years,589,Chronic kidney disease,1,Number,1990,1778805.6143234859,2023826.5464409129,1606982.680925974
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,18,65-69 years,589,Chronic kidney disease,3,Rate,1990,1639.1449511180788,1915.1151049840976,1423.739673077245
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,18,65-69 years,589,Chronic kidney disease,3,Rate,1990,1265.971853839066,1435.413709555263,1132.4198219697528
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,18,65-69 years,589,Chronic kidney disease,3,Rate,1990,1439.0530083954402,1637.2748414300386,1300.0483261378686
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,19,70-74 years,589,Chronic kidney disease,1,Number,1990,830495.1220179212,982942.7347760918,727996.8035898127
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,19,70-74 years,589,Chronic kidney disease,1,Number,1990,742154.7610600624,846435.8119669342,662073.0709451903
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,19,70-74 years,589,Chronic kidney disease,1,Number,1990,1572649.8830779828,1789527.6307266094,1414533.371411948
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,19,70-74 years,589,Chronic kidney disease,3,Rate,1990,2207.676659875746,2612.9229131255356,1935.2089002573284
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,19,70-74 years,589,Chronic kidney disease,3,Rate,1990,1577.6213457978042,1799.2948032824959,1407.389218535924
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,19,70-74 years,589,Chronic kidney disease,3,Rate,1990,1857.5814277237166,2113.752925559042,1670.8174832197858
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,20,75-79 years,589,Chronic kidney disease,1,Number,1990,682646.7552706902,806604.6607786544,596783.7886079776
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,20,75-79 years,589,Chronic kidney disease,1,Number,1990,694520.0667027256,777873.8393814662,619031.8557059739
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,20,75-79 years,589,Chronic kidney disease,1,Number,1990,1377166.821973416,1542302.712291888,1244150.9536324507
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,20,75-79 years,589,Chronic kidney disease,3,Rate,1990,2705.3910532798195,3196.647484157561,2365.1083228283196
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,20,75-79 years,589,Chronic kidney disease,3,Rate,1990,1912.0835926079112,2141.5649118124843,1704.2569557657614
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,20,75-79 years,589,Chronic kidney disease,3,Rate,1990,2237.2761181247506,2505.547599662023,2021.1852126348615
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,30,80-84 years,589,Chronic kidney disease,1,Number,1990,456942.4821752735,533350.0437896461,402311.5871998498
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,30,80-84 years,589,Chronic kidney disease,1,Number,1990,514176.56508296955,584534.0736602028,452496.6148444368
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,30,80-84 years,589,Chronic kidney disease,1,Number,1990,971119.0472582434,1092267.333997571,866733.7477495456
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,30,80-84 years,589,Chronic kidney disease,3,Rate,1990,3439.940972216393,4015.1501331882346,3028.670273374421
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,30,80-84 years,589,Chronic kidney disease,3,Rate,1990,2327.3819377534796,2645.849961712456,2048.1922355088223
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,30,80-84 years,589,Chronic kidney disease,3,Rate,1990,2745.140903785843,3087.6005829473675,2450.0665189879282
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,31,85-89 years,589,Chronic kidney disease,1,Number,1990,245935.27389483404,284668.83241930755,218083.41577978493
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,31,85-89 years,589,Chronic kidney disease,1,Number,1990,330325.3094334982,374093.07881969656,283390.45133639534
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,31,85-89 years,589,Chronic kidney disease,1,Number,1990,576260.5833283329,650987.4059314011,504856.7821858764
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,31,85-89 years,589,Chronic kidney disease,3,Rate,1990,4856.483547513166,5621.355079488617,4306.492939979383
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,31,85-89 years,589,Chronic kidney disease,3,Rate,1990,3287.7965638683013,3723.4262830772427,2820.6441514723365
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,31,85-89 years,589,Chronic kidney disease,3,Rate,1990,3813.4988973915047,4308.015898635032,3340.972535526541
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,32,90-94 years,589,Chronic kidney disease,1,Number,1990,87215.08275423099,100234.45778077925,75626.36979507151
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,32,90-94 years,589,Chronic kidney disease,1,Number,1990,141117.55047321823,161735.60783418693,117961.44420375326
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,32,90-94 years,589,Chronic kidney disease,1,Number,1990,228332.63322744923,259996.79352995078,194264.9582808117
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,32,90-94 years,589,Chronic kidney disease,3,Rate,1990,6927.546774398103,7961.683607404421,6007.048294727103
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,32,90-94 years,589,Chronic kidney disease,3,Rate,1990,4663.151561916066,5344.463886740774,3897.970811851652
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,32,90-94 years,589,Chronic kidney disease,3,Rate,1990,5328.4163295176395,6067.337553485861,4533.406203595176
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,235,95+ years,589,Chronic kidney disease,1,Number,1990,23602.225322489732,28053.720832239684,19584.492964167217
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,235,95+ years,589,Chronic kidney disease,1,Number,1990,49942.54902980444,59235.96255731392,40499.975243038665
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,235,95+ years,589,Chronic kidney disease,1,Number,1990,73544.77435229416,85938.32089515234,59900.14042805013
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,235,95+ years,589,Chronic kidney disease,3,Rate,1990,9069.714160121139,10780.30675496531,7525.805331018795
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,235,95+ years,589,Chronic kidney disease,3,Rate,1990,6589.984672491367,7816.262743818142,5344.024709844686
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,235,95+ years,589,Chronic kidney disease,3,Rate,1990,7223.823700604248,8441.16097628858,5883.600268061376
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,13,40-44 years,543,Alzheimer's disease and other dementias,1,Number,1990,6672.312718738651,13370.486711139094,2762.799408878009
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,543,Alzheimer's disease and other dementias,1,Number,1990,7745.716915409112,14708.501191707748,3451.7076543164267
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,13,40-44 years,543,Alzheimer's disease and other dementias,1,Number,1990,14418.029634147768,28468.01829183309,6279.238266550162
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,13,40-44 years,543,Alzheimer's disease and other dementias,3,Rate,1990,4.562072419433638,9.141827014190472,1.8890138269857109
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,543,Alzheimer's disease and other dementias,3,Rate,1990,5.523759408585888,10.489180372995996,2.4615413704686397
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,13,40-44 years,543,Alzheimer's disease and other dementias,3,Rate,1990,5.0327936868483,9.937118064793628,2.1918467022195096
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,14,45-49 years,543,Alzheimer's disease and other dementias,1,Number,1990,39123.753834361276,81009.06266564112,19318.381143784056
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,543,Alzheimer's disease and other dementias,1,Number,1990,45078.0032730846,88273.10890793627,22803.783231837344
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,14,45-49 years,543,Alzheimer's disease and other dementias,1,Number,1990,84201.75710744593,165773.0096231898,43597.89526112974
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,14,45-49 years,543,Alzheimer's disease and other dementias,3,Rate,1990,33.045156412804616,68.42280927270596,16.31691399657691
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,543,Alzheimer's disease and other dementias,3,Rate,1990,39.61136850666151,77.56817942885031,20.03835563590009
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,14,45-49 years,543,Alzheimer's disease and other dementias,3,Rate,1990,36.263303915582135,71.3937242579806,18.77637451100481
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,15,50-54 years,543,Alzheimer's disease and other dementias,1,Number,1990,110996.70940595395,251725.33370474848,49271.016406785115
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,15,50-54 years,543,Alzheimer's disease and other dementias,1,Number,1990,132103.08583738867,295612.47469075787,61565.1124345385
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,15,50-54 years,543,Alzheimer's disease and other dementias,1,Number,1990,243099.79524334258,552871.2636630109,111928.45250755912
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,15,50-54 years,543,Alzheimer's disease and other dementias,3,Rate,1990,103.1044173472494,233.82669632346617,45.76765803163392
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,15,50-54 years,543,Alzheimer's disease and other dementias,3,Rate,1990,125.91222401600109,281.75893015099115,58.679933018142606
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,15,50-54 years,543,Alzheimer's disease and other dementias,3,Rate,1990,114.3614420885815,260.0872408738476,52.65450440505177
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,16,55-59 years,543,Alzheimer's disease and other dementias,1,Number,1990,230525.28884567742,544157.4906043025,102153.85146874058
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,16,55-59 years,543,Alzheimer's disease and other dementias,1,Number,1990,286620.20267600904,657088.0775869694,130259.0728698599
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,16,55-59 years,543,Alzheimer's disease and other dementias,1,Number,1990,517145.4915216862,1195852.9614417434,239549.90826769633
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,16,55-59 years,543,Alzheimer's disease and other dementias,3,Rate,1990,248.1754398718666,585.8208670576671,109.97525325662507
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,16,55-59 years,543,Alzheimer's disease and other dementias,3,Rate,1990,310.49098529565674,711.812784762518,141.10752662044257
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,16,55-59 years,543,Alzheimer's disease and other dementias,3,Rate,1990,279.23628856129903,645.7090859198335,129.34663147317838
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,17,60-64 years,543,Alzheimer's disease and other dementias,1,Number,1990,402490.8108924009,983999.3318925675,170921.82186712278
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,17,60-64 years,543,Alzheimer's disease and other dementias,1,Number,1990,534940.9136986391,1229770.6885348372,240169.49440012436
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,17,60-64 years,543,Alzheimer's disease and other dementias,1,Number,1990,937431.7245910403,2207493.14992219,412660.1352972329
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,17,60-64 years,543,Alzheimer's disease and other dementias,3,Rate,1990,512.4261622012931,1252.766492065683,217.60698839715167
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,17,60-64 years,543,Alzheimer's disease and other dementias,3,Rate,1990,651.8651271982516,1498.566674894588,292.66431863253274
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,17,60-64 years,543,Alzheimer's disease and other dementias,3,Rate,1990,583.6723611146066,1374.449685412022,256.93424831753447
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,18,65-69 years,543,Alzheimer's disease and other dementias,1,Number,1990,534794.6130074149,1230667.48261734,238238.42162759835
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,18,65-69 years,543,Alzheimer's disease and other dementias,1,Number,1990,809055.1044142906,1809741.1527933858,357899.44467657106
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,18,65-69 years,543,Alzheimer's disease and other dementias,1,Number,1990,1343849.7174217065,3030016.6910701087,601765.6738073138
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,18,65-69 years,543,Alzheimer's disease and other dementias,3,Rate,1990,932.815744636681,2146.59231091007,415.5474742385529
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,18,65-69 years,543,Alzheimer's disease and other dementias,3,Rate,1990,1220.6948960717104,2730.5207968808386,539.9953884968936
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,18,65-69 years,543,Alzheimer's disease and other dementias,3,Rate,1990,1087.173867180846,2451.282253474988,486.8281819376141
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,19,70-74 years,543,Alzheimer's disease and other dementias,1,Number,1990,606866.735153568,1346705.6126301223,294101.0904079834
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,19,70-74 years,543,Alzheimer's disease and other dementias,1,Number,1990,1033225.7040414684,2213789.7422858924,508789.0320437007
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,19,70-74 years,543,Alzheimer's disease and other dementias,1,Number,1990,1640092.4391950357,3534102.4167440897,809182.7939447047
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,19,70-74 years,543,Alzheimer's disease and other dementias,3,Rate,1990,1613.2129994914246,3579.9012780511343,781.7988278607863
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,19,70-74 years,543,Alzheimer's disease and other dementias,3,Rate,1990,2196.359858144019,4705.9213735284475,1081.548592794091
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,19,70-74 years,543,Alzheimer's disease and other dementias,3,Rate,1990,1937.2431763616614,4174.408483195611,955.7899350892799
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,20,75-79 years,543,Alzheimer's disease and other dementias,1,Number,1990,743129.2909627189,1704750.9438906263,357373.3231359301
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,20,75-79 years,543,Alzheimer's disease and other dementias,1,Number,1990,1473099.7106624201,3274686.776801126,720274.6691922618
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,20,75-79 years,543,Alzheimer's disease and other dementias,1,Number,1990,2216229.00162514,4964899.078535596,1087816.1983785876
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,20,75-79 years,543,Alzheimer's disease and other dementias,3,Rate,1990,2945.0888320761264,6756.082726626628,1416.3029174722192
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,20,75-79 years,543,Alzheimer's disease and other dementias,3,Rate,1990,4055.591655408138,9015.542036932402,1982.9886034424783
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,20,75-79 years,543,Alzheimer's disease and other dementias,3,Rate,1990,3600.3744343233243,8065.7259237412045,1767.211613516964
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,30,80-84 years,543,Alzheimer's disease and other dementias,1,Number,1990,884658.7226394641,2085883.390560336,393613.5582190965
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,30,80-84 years,543,Alzheimer's disease and other dementias,1,Number,1990,2032701.623442021,4514750.33066885,916418.901439212
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,30,80-84 years,543,Alzheimer's disease and other dementias,1,Number,1990,2917360.346081486,6600486.105995097,1318983.9669878774
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,30,80-84 years,543,Alzheimer's disease and other dementias,3,Rate,1990,6659.861810066535,15702.886070684608,2963.1900270948872
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,30,80-84 years,543,Alzheimer's disease and other dementias,3,Rate,1990,9200.872549447557,20435.681216567482,4148.101923473197
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,30,80-84 years,543,Alzheimer's disease and other dementias,3,Rate,1990,8246.738893363954,18658.128934442513,3728.478860999297
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,31,85-89 years,543,Alzheimer's disease and other dementias,1,Number,1990,583314.4577844777,1345171.645932732,256221.34558956634
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,31,85-89 years,543,Alzheimer's disease and other dementias,1,Number,1990,1620038.789708661,3497655.490018162,739940.5269677856
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,31,85-89 years,543,Alzheimer's disease and other dementias,1,Number,1990,2203353.2474931395,4832423.877600958,989719.739533767
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,31,85-89 years,543,Alzheimer's disease and other dementias,3,Rate,1990,11518.70987188384,26563.102818049,5059.602592467122
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,31,85-89 years,543,Alzheimer's disease and other dementias,3,Rate,1990,16124.583294183822,34812.893148873045,7364.782087705435
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,31,85-89 years,543,Alzheimer's disease and other dementias,3,Rate,1990,14581.05139058528,31979.357363853855,6549.632656877677
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,32,90-94 years,543,Alzheimer's disease and other dementias,1,Number,1990,240347.95787866335,564454.7385283825,99611.97216578349
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,32,90-94 years,543,Alzheimer's disease and other dementias,1,Number,1990,808608.7668021088,1771895.7395804361,338572.05394729937
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,32,90-94 years,543,Alzheimer's disease and other dementias,1,Number,1990,1048956.724680773,2336350.4781088186,437197.03594288416
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,32,90-94 years,543,Alzheimer's disease and other dementias,3,Rate,1990,19090.983666523367,44834.981286494614,7912.23919850069
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,32,90-94 years,543,Alzheimer's disease and other dementias,3,Rate,1990,26720.030366512725,58551.31667088456,11187.9266391115
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,32,90-94 years,543,Alzheimer's disease and other dementias,3,Rate,1990,24478.665452864665,54521.54544475687,10202.518109683517
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,235,95+ years,543,Alzheimer's disease and other dementias,1,Number,1990,82636.0208508029,196250.29168820364,32441.28627667929
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,235,95+ years,543,Alzheimer's disease and other dementias,1,Number,1990,323533.7138092303,718653.0668698065,127249.04293912867
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,235,95+ years,543,Alzheimer's disease and other dementias,1,Number,1990,406169.7346600336,916661.1211165919,159269.84759652632
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,235,95+ years,543,Alzheimer's disease and other dementias,3,Rate,1990,31754.84846051505,75413.82327861965,12466.332707864498
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,235,95+ years,543,Alzheimer's disease and other dementias,3,Rate,1990,42690.69673966109,94827.212217075,16790.67766560367
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,235,95+ years,543,Alzheimer's disease and other dementias,3,Rate,1990,39895.40496310956,90037.64564460775,15644.038750436706
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,13,40-44 years,543,Alzheimer's disease and other dementias,1,Number,2021,11166.433572986009,23066.61051100595,4514.422702133692
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,543,Alzheimer's disease and other dementias,1,Number,2021,13206.50492292687,26459.142623468106,5693.7626716517
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,13,40-44 years,543,Alzheimer's disease and other dementias,1,Number,2021,24372.938495912862,49687.02798968179,10530.066341371667
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,13,40-44 years,543,Alzheimer's disease and other dementias,3,Rate,2021,4.42829637439537,9.147574919765814,1.7902942379659847
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,543,Alzheimer's disease and other dementias,3,Rate,2021,5.323274771341428,10.66514473139019,2.2950404638392183
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,13,40-44 years,543,Alzheimer's disease and other dementias,3,Rate,2021,4.872143874634439,9.932423581560059,2.1049574401220212
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,14,45-49 years,543,Alzheimer's disease and other dementias,1,Number,2021,77898.64441878693,165344.43031133834,38201.309838791945
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,543,Alzheimer's disease and other dementias,1,Number,2021,91181.88500533692,181498.56028214947,46598.75857415756
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,14,45-49 years,543,Alzheimer's disease and other dementias,1,Number,2021,169080.5294241239,347561.1507771667,86407.91433904896
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,14,45-49 years,543,Alzheimer's disease and other dementias,3,Rate,2021,32.74950527208624,69.51274098019272,16.060279447743422
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,543,Alzheimer's disease and other dementias,3,Rate,2021,38.69499577305494,77.02282117245393,19.775186331704973
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,14,45-49 years,543,Alzheimer's disease and other dementias,3,Rate,2021,35.70831628130349,73.4018490556852,18.248589266519726
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,15,50-54 years,543,Alzheimer's disease and other dementias,1,Number,2021,232699.20667489772,529614.9387132813,103339.17693814897
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,15,50-54 years,543,Alzheimer's disease and other dementias,1,Number,2021,281034.7863832182,613277.2803986964,127990.35855370048
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,15,50-54 years,543,Alzheimer's disease and other dementias,1,Number,2021,513733.9930581163,1160016.557552651,232655.9818581966
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,15,50-54 years,543,Alzheimer's disease and other dementias,3,Rate,2021,104.82871006260949,238.58633490214777,46.553285557576025
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,15,50-54 years,543,Alzheimer's disease and other dementias,3,Rate,2021,126.057033591101,275.0830803929752,57.409565325270684
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,15,50-54 years,543,Alzheimer's disease and other dementias,3,Rate,2021,115.46582506877755,260.723002022776,52.291293286882535
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,16,55-59 years,543,Alzheimer's disease and other dementias,1,Number,2021,500944.22330426885,1216120.359048169,221073.2397384847
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,16,55-59 years,543,Alzheimer's disease and other dementias,1,Number,2021,637617.7191802548,1507295.6172537496,282664.6525404502
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,16,55-59 years,543,Alzheimer's disease and other dementias,1,Number,2021,1138561.9424845248,2753866.5992182866,515355.6404962967
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,16,55-59 years,543,Alzheimer's disease and other dementias,3,Rate,2021,257.2579590199996,624.5338840874791,113.53130309383263
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,16,55-59 years,543,Alzheimer's disease and other dementias,3,Rate,2021,317.2171845343002,749.8851703507225,140.62671495629996
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,16,55-59 years,543,Alzheimer's disease and other dementias,3,Rate,2021,287.7132603745815,695.8988425072209,130.22976269175226
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,17,60-64 years,543,Alzheimer's disease and other dementias,1,Number,2021,826616.970355403,1992807.9851133092,358661.81621809304
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,17,60-64 years,543,Alzheimer's disease and other dementias,1,Number,2021,1101750.408245615,2556907.141479916,491136.96656620083
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,17,60-64 years,543,Alzheimer's disease and other dementias,1,Number,2021,1928367.3786010202,4570023.091919671,851488.9506791013
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,17,60-64 years,543,Alzheimer's disease and other dementias,3,Rate,2021,531.4602915220024,1281.244337701335,230.59593528925961
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,17,60-64 years,543,Alzheimer's disease and other dementias,3,Rate,2021,669.7125768192043,1554.24754789489,298.54366378132636
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,17,60-64 years,543,Alzheimer's disease and other dementias,3,Rate,2021,602.5247033030802,1427.9186829766627,266.0505114673618
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,18,65-69 years,543,Alzheimer's disease and other dementias,1,Number,2021,1286305.9694132584,2965263.233565081,579444.8489531855
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,18,65-69 years,543,Alzheimer's disease and other dementias,1,Number,2021,1840786.0983928922,4101811.2763978797,836148.0125406971
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,18,65-69 years,543,Alzheimer's disease and other dementias,1,Number,2021,3127092.067806148,7085605.7716493225,1409726.5252814372
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,18,65-69 years,543,Alzheimer's disease and other dementias,3,Rate,2021,975.7068878926272,2249.2531560931384,439.5286531519528
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,18,65-69 years,543,Alzheimer's disease and other dementias,3,Rate,2021,1278.2444816626914,2848.3035771809223,580.62236770285
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,18,65-69 years,543,Alzheimer's disease and other dementias,3,Rate,2021,1133.6526963671886,2568.7174903233813,511.0627515507862
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,19,70-74 years,543,Alzheimer's disease and other dementias,1,Number,2021,1608267.2430023532,3565107.6775597446,790229.5472598481
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,19,70-74 years,543,Alzheimer's disease and other dementias,1,Number,2021,2518481.6490134033,5375568.282124301,1266580.1806488363
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,19,70-74 years,543,Alzheimer's disease and other dementias,1,Number,2021,4126748.8920157556,8978837.189686256,2067522.7902761982
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,19,70-74 years,543,Alzheimer's disease and other dementias,3,Rate,2021,1668.4756499325576,3698.573962304684,819.8132264379873
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,19,70-74 years,543,Alzheimer's disease and other dementias,3,Rate,2021,2301.080024592568,4911.535805581637,1157.2458168903545
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,19,70-74 years,543,Alzheimer's disease and other dementias,3,Rate,2021,2004.8409065469148,4362.063348689699,1004.4357855607358
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,20,75-79 years,543,Alzheimer's disease and other dementias,1,Number,2021,1814928.1533902413,4130541.6001553442,887676.2580644027
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,20,75-79 years,543,Alzheimer's disease and other dementias,1,Number,2021,3050444.3674118314,6570507.550436068,1512570.651944319
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,20,75-79 years,543,Alzheimer's disease and other dementias,1,Number,2021,4865372.520802076,10651564.79249036,2392862.162459338
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,20,75-79 years,543,Alzheimer's disease and other dementias,3,Rate,2021,3035.6708931056164,6908.794094648316,1484.7381005542259
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,20,75-79 years,543,Alzheimer's disease and other dementias,3,Rate,2021,4230.988164934422,9113.340987462152,2097.946317386343
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,20,75-79 years,543,Alzheimer's disease and other dementias,3,Rate,2021,3689.118919168918,8076.439990303531,1814.363244900505
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,30,80-84 years,543,Alzheimer's disease and other dementias,1,Number,2021,2523173.6810549586,5839855.615632435,1139057.0865359786
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,30,80-84 years,543,Alzheimer's disease and other dementias,1,Number,2021,4767096.45276908,10157842.261625156,2204671.2253721408
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,30,80-84 years,543,Alzheimer's disease and other dementias,1,Number,2021,7290270.133824036,15997697.877257591,3360051.7519620117
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,30,80-84 years,543,Alzheimer's disease and other dementias,3,Rate,2021,6884.162301673082,15933.312152947643,3107.7741153775723
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,30,80-84 years,543,Alzheimer's disease and other dementias,3,Rate,2021,9359.875573237241,19944.245014416498,4328.724739226358
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,30,80-84 years,543,Alzheimer's disease and other dementias,3,Rate,2021,8323.836128040966,18265.745042612303,3836.4175334608785
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,31,85-89 years,543,Alzheimer's disease and other dementias,1,Number,2021,2054992.9554385655,4713162.917182922,901077.9886097081
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,31,85-89 years,543,Alzheimer's disease and other dementias,1,Number,2021,4626795.813831944,9664948.60673529,2129875.017465229
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,31,85-89 years,543,Alzheimer's disease and other dementias,1,Number,2021,6681788.769270502,14385687.217770904,3013871.493762806
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,31,85-89 years,543,Alzheimer's disease and other dementias,3,Rate,2021,11911.166250329252,27318.471784966125,5222.835289258676
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,31,85-89 years,543,Alzheimer's disease and other dementias,3,Rate,2021,16251.973844484724,33948.87051107207,7481.348749470367
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,31,85-89 years,543,Alzheimer's disease and other dementias,3,Rate,2021,14614.013614874773,31463.525130679394,6591.761662070807
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,32,90-94 years,543,Alzheimer's disease and other dementias,1,Number,2021,1126553.2391287053,2619840.2487785844,464643.484068865
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,32,90-94 years,543,Alzheimer's disease and other dementias,1,Number,2021,3217440.046517102,6751756.38827307,1370948.1572771054
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,32,90-94 years,543,Alzheimer's disease and other dementias,1,Number,2021,4343993.285645806,9371596.637051655,1829089.5736924044
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,32,90-94 years,543,Alzheimer's disease and other dementias,3,Rate,2021,19328.359416256706,44948.79796425032,7971.9235173037005
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,32,90-94 years,543,Alzheimer's disease and other dementias,3,Rate,2021,26676.672801998684,55980.65337806064,11366.905021205965
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,32,90-94 years,543,Alzheimer's disease and other dementias,3,Rate,2021,24282.53434055658,52386.387869662656,10224.447291827893
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,235,95+ years,543,Alzheimer's disease and other dementias,1,Number,2021,460579.740146366,1057014.8400667126,181349.63732381025
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,235,95+ years,543,Alzheimer's disease and other dementias,1,Number,2021,1662724.5452280997,3618294.063286169,663860.6106781653
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,235,95+ years,543,Alzheimer's disease and other dementias,1,Number,2021,2123304.2853744663,4683582.644336548,834243.3213951035
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,235,95+ years,543,Alzheimer's disease and other dementias,3,Rate,2021,30460.779274963552,69906.45251439213,11993.691412392134
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,235,95+ years,543,Alzheimer's disease and other dementias,3,Rate,2021,42219.703045718044,91875.29066221247,16856.66933047903
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,235,95+ years,543,Alzheimer's disease and other dementias,3,Rate,2021,38957.50519855462,85932.42921959369,15306.349991366174
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,13,40-44 years,589,Chronic kidney disease,1,Number,2021,1277815.9492756254,1469384.5215089747,1124600.0621008337
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,589,Chronic kidney disease,1,Number,2021,952467.9259337,1090390.885173074,834572.7196537801
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,13,40-44 years,589,Chronic kidney disease,1,Number,2021,2230283.8752093255,2524763.2612015144,1983807.6192241632
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,13,40-44 years,589,Chronic kidney disease,3,Rate,2021,506.74619593950416,582.7169531489784,445.98504483058645
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,13,40-44 years,589,Chronic kidney disease,3,Rate,2021,383.92053841835576,439.51449106460933,336.3993675321452
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,13,40-44 years,589,Chronic kidney disease,3,Rate,2021,445.8331490525546,504.6994994070082,396.56261152412696
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,14,45-49 years,589,Chronic kidney disease,1,Number,2021,1488137.5457268192,1687263.65214644,1292857.4638707908
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,589,Chronic kidney disease,1,Number,2021,1203153.8905879897,1357358.5664250795,1055735.1797395474
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,14,45-49 years,589,Chronic kidney disease,1,Number,2021,2691291.4363148124,3005086.144199247,2400805.391737329
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,14,45-49 years,589,Chronic kidney disease,3,Rate,2021,625.6305069618941,709.345461447374,543.5324663862983
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,14,45-49 years,589,Chronic kidney disease,3,Rate,2021,510.58425374636545,576.0243274995261,448.0239503175009
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,14,45-49 years,589,Chronic kidney disease,3,Rate,2021,568.377010294488,634.6476844797444,507.0289201837795
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,15,50-54 years,589,Chronic kidney disease,1,Number,2021,1962376.214366484,2226366.973140646,1717834.685394448
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,15,50-54 years,589,Chronic kidney disease,1,Number,2021,1543886.7109365894,1760309.7669221594,1352000.5567803825
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,15,50-54 years,589,Chronic kidney disease,1,Number,2021,3506262.925303075,3940981.655798725,3158788.3409935394
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,15,50-54 years,589,Chronic kidney disease,3,Rate,2021,884.0312356414082,1002.9564829861823,773.8676755451713
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,15,50-54 years,589,Chronic kidney disease,3,Rate,2021,692.5042322554607,789.579931635467,606.4344624186665
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,15,50-54 years,589,Chronic kidney disease,3,Rate,2021,788.0606443194544,885.7671569656859,709.9629515253703
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,16,55-59 years,589,Chronic kidney disease,1,Number,2021,2305762.3134616865,2646332.1620472316,2019972.684717218
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,16,55-59 years,589,Chronic kidney disease,1,Number,2021,1898179.400570432,2139579.079206263,1694447.01667899
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,16,55-59 years,589,Chronic kidney disease,1,Number,2021,4203941.714032119,4750050.37408481,3786690.948636308
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,16,55-59 years,589,Chronic kidney disease,3,Rate,2021,1184.1152750175438,1359.013597175961,1037.3491218619495
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,16,55-59 years,589,Chronic kidney disease,3,Rate,2021,944.3513049858238,1064.4485420933374,842.9936869767257
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,16,55-59 years,589,Chronic kidney disease,3,Rate,2021,1062.331114220716,1200.332128693135,956.8923377902883
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,17,60-64 years,589,Chronic kidney disease,1,Number,2021,2397709.438576661,2716794.650258121,2138983.777192499
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,17,60-64 years,589,Chronic kidney disease,1,Number,2021,1979662.4903353038,2187453.795874733,1787907.276670541
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,17,60-64 years,589,Chronic kidney disease,1,Number,2021,4377371.928911963,4910553.522138651,3955948.2180862147
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,17,60-64 years,589,Chronic kidney disease,3,Rate,2021,1541.5693155478411,1746.7200996500308,1375.2257485093717
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,17,60-64 years,589,Chronic kidney disease,3,Rate,2021,1203.362265820205,1329.6707742010028,1086.801493706277
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,17,60-64 years,589,Chronic kidney disease,3,Rate,2021,1367.724196116787,1534.3185312162718,1236.048977406969
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,18,65-69 years,589,Chronic kidney disease,1,Number,2021,2472624.2611100245,2745920.9879527423,2203874.758112043
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,18,65-69 years,589,Chronic kidney disease,1,Number,2021,2172817.058783463,2403543.991098743,1962977.1807845323
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,18,65-69 years,589,Chronic kidney disease,1,Number,2021,4645441.319893483,5085305.06040214,4254096.903881034
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,18,65-69 years,589,Chronic kidney disease,3,Rate,2021,1875.5697167727067,2082.8745922531402,1671.7140654516936
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,18,65-69 years,589,Chronic kidney disease,3,Rate,2021,1508.807252226283,1669.0243617864073,1363.09414285465
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,18,65-69 years,589,Chronic kidney disease,3,Rate,2021,1684.0940285482056,1843.5561437175975,1542.2214380389014
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,19,70-74 years,589,Chronic kidney disease,1,Number,2021,2345351.3942982038,2632021.7557481416,2129690.4127850733
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,19,70-74 years,589,Chronic kidney disease,1,Number,2021,2038277.5208283698,2246826.624366565,1843966.6596077322
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,19,70-74 years,589,Chronic kidney disease,1,Number,2021,4383628.915126573,4801099.152860416,4010470.8161867163
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,19,70-74 years,589,Chronic kidney disease,3,Rate,2021,2433.1538859280267,2730.556273322098,2209.4192436533463
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,19,70-74 years,589,Chronic kidney disease,3,Rate,2021,1862.3283157896315,2052.874939977431,1684.7908532906104
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,19,70-74 years,589,Chronic kidney disease,3,Rate,2021,2129.637348463623,2332.4510964709207,1948.3511493417584
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,20,75-79 years,589,Chronic kidney disease,1,Number,2021,1855723.414811431,2043923.891831092,1620964.3737273042
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,20,75-79 years,589,Chronic kidney disease,1,Number,2021,1725754.6014427752,1912797.0610206574,1556906.8041214296
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,20,75-79 years,589,Chronic kidney disease,1,Number,2021,3581478.0162542043,3914140.680139821,3246794.5350276707
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,20,75-79 years,589,Chronic kidney disease,3,Rate,2021,3103.9055432991277,3418.691949080521,2711.244717259675
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,20,75-79 years,589,Chronic kidney disease,3,Rate,2021,2393.633980770034,2653.06321057949,2159.4408777015815
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,20,75-79 years,589,Chronic kidney disease,3,Rate,2021,2715.6190511333853,2967.8571113835455,2461.8487268165554
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,30,80-84 years,589,Chronic kidney disease,1,Number,2021,1454426.9179003623,1605874.4162514065,1293393.0909843924
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,30,80-84 years,589,Chronic kidney disease,1,Number,2021,1487325.1902811427,1673408.7680089185,1306166.760354338
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,30,80-84 years,589,Chronic kidney disease,1,Number,2021,2941752.1081815055,3250377.7864594683,2607162.9191544773
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,30,80-84 years,589,Chronic kidney disease,3,Rate,2021,3968.2210677474754,4381.426534600251,3528.860508118634
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,30,80-84 years,589,Chronic kidney disease,3,Rate,2021,2920.263698437752,3285.626378008264,2564.5712177091564
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,30,80-84 years,589,Chronic kidney disease,3,Rate,2021,3358.8141493157063,3711.1947228382583,2976.7891312366805
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,31,85-89 years,589,Chronic kidney disease,1,Number,2021,1035554.6770721673,1145238.5815658518,914201.7418588316
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,31,85-89 years,589,Chronic kidney disease,1,Number,2021,1182684.0757551852,1345065.4841705956,985766.7847864215
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,31,85-89 years,589,Chronic kidney disease,1,Number,2021,2218238.7528273496,2475952.2879235502,1887503.7698359126
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,31,85-89 years,589,Chronic kidney disease,3,Rate,2021,6002.290123315867,6638.040828909267,5298.903290545448
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,31,85-89 years,589,Chronic kidney disease,3,Rate,2021,4154.268188797146,4724.645293943741,3462.5811571836584
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,31,85-89 years,589,Chronic kidney disease,3,Rate,2021,4851.60073960269,5415.25655703203,4128.23672567563
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,32,90-94 years,589,Chronic kidney disease,1,Number,2021,524474.750717305,581889.2994963224,446360.11830334755
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,32,90-94 years,589,Chronic kidney disease,1,Number,2021,772916.0265788686,882293.1584048821,617140.7162400809
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,32,90-94 years,589,Chronic kidney disease,1,Number,2021,1297390.7772961727,1466294.7484577033,1067744.6097082186
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,32,90-94 years,589,Chronic kidney disease,3,Rate,2021,8998.453099700846,9983.518870211023,7658.234423366053
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,32,90-94 years,589,Chronic kidney disease,3,Rate,2021,6408.45754586333,7315.333172311203,5116.881968865076
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,32,90-94 years,589,Chronic kidney disease,3,Rate,2021,7252.298526085812,8196.456633682075,5968.59696764689
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,235,95+ years,589,Chronic kidney disease,1,Number,2021,182481.4869564215,207164.09613706282,147428.61497992062
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,235,95+ years,589,Chronic kidney disease,1,Number,2021,400144.48097510735,466090.56289735646,304933.2460579326
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,235,95+ years,589,Chronic kidney disease,1,Number,2021,582625.9679315288,670543.2601797817,453032.263332036
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,1,Male,235,95+ years,589,Chronic kidney disease,3,Rate,2021,12068.547118855598,13700.949599135736,9750.299694662712
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,2,Female,235,95+ years,589,Chronic kidney disease,3,Rate,2021,10160.420865041391,11834.915900179025,7742.828560678197
+1,All Population,2,DALYs (Disability-Adjusted Life Years),1,Global,3,Both,235,95+ years,589,Chronic kidney disease,3,Rate,2021,10689.779289218786,12302.849254459357,8312.047818788336

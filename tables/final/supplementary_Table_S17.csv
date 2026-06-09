@@ -1,0 +1,21 @@
+﻿Supplementary Table S17. Exploratory ARIMA-based extensions of standard GBD age-standardised DALY rates for CKD and ADOD through 2040.,,,,
+Region,2021 ASDR (95% UI),2040 projected ASDR (95% PI),"Change, %","ARIMA(p,d,q)"
+Chronic kidney disease,,,,
+Global,529.62 (486.25–577.42),532.38 (480.40–584.36),0.52,"ARIMA(1,1,0)"
+High SDI,358.51 (324.74–390.20),362.59 (276.36–448.81),1.14,"ARIMA(1,1,0)"
+High-middle SDI,324.64 (293.58–360.92),322.82 (273.56–372.08),-0.56,"ARIMA(1,1,0)"
+Middle SDI,596.45 (540.33–650.48),598.42 (538.34–658.49),0.33,"ARIMA(1,1,0)"
+Low-middle SDI,686.98 (622.50–765.20),731.39 (705.26–757.52),6.46,"ARIMA(0,1,1)"
+Low SDI,791.80 (704.14–909.10),782.66 (675.47–889.85),-1.15,"ARIMA(1,1,0)"
+Alzheimer’s disease and other dementias,,,,
+Global,450.98 (212.69–950.16),450.98 (440.71–461.26),0,"ARIMA(0,1,0)"
+High SDI,460.75 (220.37–948.43),451.94 (447.53–456.36),-1.91,"ARIMA(0,1,0)"
+High-middle SDI,481.70 (228.79–1023.96),494.52 (477.05–512.00),2.66,"ARIMA(0,1,0)"
+Middle SDI,455.35 (215.96–982.76),445.08 (432.26–457.89),-2.26,"ARIMA(1,0,0)"
+Low-middle SDI,360.40 (164.09–783.93),375.65 (370.97–380.32),4.23,"ARIMA(0,1,2)"
+Low SDI,383.04 (167.71–863.74),385.70 (318.68–452.73),0.7,"ARIMA(0,2,1)"
+,,,,
+"Note: ASDRs are expressed per 100,000 population. Historical 2021 estimates are standard GBD age-standardised DALY rates with 95% uncertainty intervals. The 2040 values are exploratory ARIMA-based extensions of historical standard GBD ASDR point-estimate series and are shown with 95% prediction intervals. Prediction intervals were conditional on fitted time-series models and did not propagate GBD uncertainty intervals. These estimates should not be interpreted as forecasts of future absolute DALY counts, clinical caseloads, health-care demand, or policy-sensitive disease burden. Percentage change was calculated from the 2021 point estimate to the 2040 ARIMA-extended point estimate.",,,,
+,,,,
+,,,,
+,,,,

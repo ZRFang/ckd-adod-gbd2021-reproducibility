@@ -1,0 +1,10 @@
+﻿Supplementary Table S9. Secondary survey-weighted logistic regression analyses for low cognitive performance in NHANES 2011–2014.,,,,,,,
+Binary outcome,Model,Exposure contrast,OR,95% CI,Nominal P value,FDR q value,Unweighted n
+Low DSST,Model 3: fully adjusted logistic model,CKD phenotype vs no CKD phenotype,1.68,1.13 to 2.51,0.015,0.029,2573
+Low Animal Fluency,Model 3: fully adjusted logistic model,CKD phenotype vs no CKD phenotype,1.22,0.91 to 1.63,0.174,0.233,2643
+Low CERAD immediate recall,Model 3: fully adjusted logistic model,CKD phenotype vs no CKD phenotype,1.44,1.12 to 1.86,0.007,0.029,2659
+Low CERAD delayed recall,Model 3: fully adjusted logistic model,CKD phenotype vs no CKD phenotype,1.17,0.86 to 1.59,0.297,0.297,2656
+,,,,,,,
+"Note: Low cognitive performance was defined using survey-weighted domain-specific lowest-quartile cutoffs. Values are odds ratios from Model 3 survey-weighted logistic regression models. Model 3 adjusted for age, sex, race/ethnicity, educational attainment, family income-to-poverty ratio, body-mass index, diabetes, hypertension, smoking status, and self-reported history of stroke. FDR q values were calculated using the Benjamini–Hochberg procedure across the four binary low-cognition outcomes. OR >1 indicates higher odds of low cognitive performance among participants with single-visit CKD phenotype. CI, confidence interval; CKD, chronic kidney disease; DSST, Digit Symbol Substitution Test; FDR, false discovery rate; NHANES, National Health and Nutrition Examination Survey; OR, odds ratio.",,,,,,,
+,,,,,,,
+,,,,,,,

@@ -1,0 +1,45 @@
+﻿Table S12. Country-level ecological sensitivity analyses for the association between CKD and ADOD burden across 204 countries and territories in 2021,,,,,,
+Outcome,log-transformed ADOD age-standardized DALY rate (ASDR),,,,,
+Primary ecological predictor,log-transformed CKD age-standardized DALY rate (ASDR),,,,,
+Analytical unit,204 countries and territories,,,,,
+Covariates,SDI in 2021 and population aged ≥65 years (%),,,,,
+,,,,,,
+Panel A. Main and adjusted country-level correlation analyses,,,,,,
+Analysis,Estimate,95% CI,P value,N,Adjusted covariates,Interpretation
+Pearson correlation,-0.055,-0.191 to 0.083,0.434,204,None,No statistically significant crude country-level linear association
+Spearman rank correlation,-0.027,—,0.701,204,None,No statistically significant crude rank-based association
+Partial correlation adjusted for SDI,-0.034,—,0.633,204,SDI_2021,No material change after adjustment for development level alone
+Partial correlation adjusted for SDI and population aging,-0.14,—,0.047,204,SDI_2021 + Age65plus_pct_2021,Weak inverse association emerged after joint adjustment for development level and population aging
+,,,,,,
+Panel B. Primary country-level multivariable linear regression model: log_ADOD_ASDR ~ log_CKD_ASDR + SDI_2021 + Age65plus_pct_2021,,,,,,
+Term,Estimate (β),95% CI,P value,HC3 robust SE,HC3 P value,Interpretation
+Intercept,6.284,5.901 to 6.667,<0.001,0.181,<0.001,Model intercept
+log_CKD_ASDR,-0.052,-0.103 to -0.001,0.047,0.023,0.025,Weak inverse association after adjustment
+SDI_2021,0.193,-0.008 to 0.393,0.06,0.104,0.064,Borderline positive association; not conventionally significant
+Age65plus_pct_2021,-0.009,-0.015 to -0.003,0.006,0.003,<0.001,Inverse association with age-standardized ADOD burden in the jointly adjusted model
+,,,,,,
+Panel C. Sensitivity model excluding countries with Cook's D > 4/n (n = 9 excluded; remaining n = 195),,,,,,
+Term,Estimate (β),95% CI,P value,HC3 robust SE,HC3 P value,Interpretation
+Intercept,6.322,5.963 to 6.680,<0.001,0.174,<0.001,Model intercept
+log_CKD_ASDR,-0.066,-0.113 to -0.018,0.007,0.022,0.003,Inverse association strengthened after exclusion of high-influence countries
+SDI_2021,0.287,0.086 to 0.488,0.005,0.092,0.002,Positive association became statistically significant after exclusion
+Age65plus_pct_2021,-0.011,-0.017 to -0.005,<0.001,0.002,<0.001,Inverse association remained statistically significant
+,,,,,,
+Panel D. Model diagnostics and influence summary,,,,,,
+Metric,Value,Comment,,,,
+Full-sample R-squared,0.041,Modest explained variance in the 204-country model,,,,
+Full-sample adjusted R-squared,0.026,Limited explanatory power,,,,
+Full-sample overall model p value,0.04,The jointly adjusted model was statistically significant,,,,
+Sensitivity-model R-squared,0.078,Model fit improved after excluding influential countries,,,,
+Sensitivity-model adjusted R-squared,0.064,Explained variance increased after exclusion,,,,
+Sensitivity-model overall model p value,0.001,Sensitivity model remained statistically significant,,,,
+VIF: log_CKD_ASDR,2.25,Low-to-moderate collinearity,,,,
+VIF: SDI_2021,2.36,Low-to-moderate collinearity,,,,
+VIF: Age65plus_pct_2021,3.52,Acceptable collinearity,,,,
+Cook's distance cutoff,0.0196,Threshold used to identify potentially influential observations,,,,
+Influential countries excluded in sensitivity analysis (n = 9),Afghanistan; Central African Republic; Chad; Democratic Republic of the Congo; Equatorial Guinea; Gabon; Italy; Japan; Somalia,,,,,
+,,,,,,
+"Abbreviations: ADOD, Alzheimer's disease and other dementias; ASDR, age-standardized DALY rate; CKD, chronic kidney disease; HC3, heteroskedasticity-consistent covariance matrix estimator type 3; SDI, Socio-demographic Index; VIF, variance inflation factor. Pearson and Spearman correlations were calculated using log-transformed ASDRs. Partial correlations were computed using Pearson partial correlation. The primary country-level model used all 204 countries and territories. The sensitivity model excluded countries with Cook's D > 4/n. Across 204 countries, crude correlations were near null, whereas a weak inverse association emerged after joint adjustment for SDI and population aging and was strengthened after exclusion of influential countries.",,,,,,
+,,,,,,
+,,,,,,
+,,,,,,

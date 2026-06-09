@@ -1,0 +1,27 @@
+﻿Table S13. Top 10 SDI-specific frontier gaps for CKD and ADOD standard GBD age-standardized DALY rates in 2021.,,,,,,,,,,,
+Disease,Rank,Location ID,Location,Year,SDI,SDI group,Observed ASDR,Frontier ASDR,Effective difference,Effective ratio,Population
+CKD,1,183,Mauritius,2021,0.718,High-middle SDI,2196.12,192.72,2003.39,11.4,1271964
+CKD,2,298,American Samoa,2021,0.724,High-middle SDI,1950.94,188.63,1762.31,10.34,49759
+CKD,3,152,Saudi Arabia,2021,0.815,High SDI,1762.78,153.29,1609.49,11.5,37704188
+CKD,4,127,El Salvador,2021,0.564,Low-middle SDI,1904.01,353.87,1550.14,5.38,6450229
+CKD,5,369,Nauru,2021,0.625,Middle SDI,1785,285.72,1499.28,6.25,11024
+CKD,6,374,Niue,2021,0.726,High-middle SDI,1612.3,186.95,1425.36,8.62,1672
+CKD,7,173,Gabon,2021,0.635,Middle SDI,1670.81,276.43,1394.38,6.04,1816084
+CKD,8,113,Guyana,2021,0.651,Middle SDI,1574.82,259.48,1315.34,6.07,764740
+CKD,9,376,Northern Mariana Islands,2021,0.772,High-middle SDI,1474.97,163.25,1311.73,9.04,48492
+CKD,10,25,Micronesia (Federated States of),2021,0.588,Low-middle SDI,1629.46,328.23,1301.23,4.96,102578
+ADOD,1,171,Democratic Republic of the Congo,2021,0.383,Low SDI,600.24,297.55,302.69,2.02,90017764
+ADOD,2,160,Afghanistan,2021,0.337,Low SDI,577.72,296.79,280.93,1.95,31222196
+ADOD,3,173,Gabon,2021,0.635,Middle SDI,588.29,307.87,280.42,1.91,1816084
+ADOD,4,168,Angola,2021,0.454,Low SDI,570.59,300.15,270.43,1.9,32706452
+ADOD,5,170,Congo,2021,0.583,Low-middle SDI,572.08,301.71,270.37,1.9,5391603
+ADOD,6,169,Central African Republic,2021,0.309,Low SDI,567,296.85,270.15,1.91,5484135
+ADOD,7,172,Equatorial Guinea,2021,0.658,Middle SDI,562.36,310.71,251.65,1.81,1512312
+ADOD,8,6,China,2021,0.722,High-middle SDI,562.39,317.71,244.68,1.77,1422745953
+ADOD,9,178,Eritrea,2021,0.404,Low SDI,499.44,298.05,201.39,1.68,6597908
+ADOD,10,135,Brazil,2021,0.653,Middle SDI,503.99,310.16,193.83,1.62,220356040
+,,,,,,,,,,,
+Notes,,,,,,,,,,,
+"Effective difference was calculated as max{0, observed ASDR − frontier ASDR at the same SDI}.",,,,,,,,,,,
+A larger effective difference indicates a larger benchmarking gap relative to countries or territories with similar SDI levels.,,,,,,,,,,,
+Frontier gaps are ecological benchmarking signals and should not be interpreted as direct causal measures of health-system performance.,,,,,,,,,,,

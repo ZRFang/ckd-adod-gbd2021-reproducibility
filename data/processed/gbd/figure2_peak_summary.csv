@@ -1,0 +1,21 @@
+summary_type,cause_name,year,metric_name,sex_name,peak_age,peak_value
+sex_specific,Alzheimer's disease and other dementias,1990,Number,Female,80-84 years,2032701.623442021
+sex_specific,Alzheimer's disease and other dementias,1990,Number,Male,80-84 years,884658.7226394641
+sex_specific,Alzheimer's disease and other dementias,1990,Rate,Female,95+ years,42690.69673966109
+sex_specific,Alzheimer's disease and other dementias,1990,Rate,Male,95+ years,31754.84846051505
+sex_specific,Alzheimer's disease and other dementias,2021,Number,Female,80-84 years,4767096.45276908
+sex_specific,Alzheimer's disease and other dementias,2021,Number,Male,80-84 years,2523173.6810549586
+sex_specific,Alzheimer's disease and other dementias,2021,Rate,Female,95+ years,42219.703045718044
+sex_specific,Alzheimer's disease and other dementias,2021,Rate,Male,95+ years,30460.779274963552
+sex_specific,Chronic kidney disease,1990,Number,Female,65-69 years,839063.8755756285
+sex_specific,Chronic kidney disease,1990,Number,Male,60-64 years,1016895.5688770416
+sex_specific,Chronic kidney disease,1990,Rate,Female,95+ years,6589.984672491367
+sex_specific,Chronic kidney disease,1990,Rate,Male,95+ years,9069.71416012114
+sex_specific,Chronic kidney disease,2021,Number,Female,65-69 years,2172817.058783463
+sex_specific,Chronic kidney disease,2021,Number,Male,65-69 years,2472624.2611100245
+sex_specific,Chronic kidney disease,2021,Rate,Female,95+ years,10160.420865041391
+sex_specific,Chronic kidney disease,2021,Rate,Male,95+ years,12068.547118855598
+female_plus_male_number,Alzheimer's disease and other dementias,1990,Number,Female+Male,80-84 years,2917360.346081485
+female_plus_male_number,Alzheimer's disease and other dementias,2021,Number,Female+Male,80-84 years,7290270.133824039
+female_plus_male_number,Chronic kidney disease,1990,Number,Female+Male,60-64 years,1851633.1058534766
+female_plus_male_number,Chronic kidney disease,2021,Number,Female+Male,65-69 years,4645441.319893488

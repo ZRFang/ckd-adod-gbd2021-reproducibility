@@ -1,0 +1,16 @@
+﻿"Table S5. Order-averaged Das Gupta decomposition results for changes in DALYs in CKD and ADOD by SDI group, 1990–2021.",,,,,
+Disease,Region,Population Growth (%),Population Aging (%),Epidemiological Change (%),Net Change (%)
+Chronic kidney disease,Global,120.43,13.45,26.33,160.2
+Chronic kidney disease,High SDI,83.21,31.78,53.33,168.32
+Chronic kidney disease,High-middle SDI,90.93,16.36,-4.29,103
+Chronic kidney disease,Middle SDI,156.05,18.6,14.21,188.86
+Chronic kidney disease,Low-middle SDI,144.07,8.18,32.75,185
+Chronic kidney disease,Low SDI,129.4,-3.81,-12.63,112.96
+Alzheimer's disease and other dementias,Global,122.75,42.34,2.6,167.7
+Alzheimer's disease and other dementias,High SDI,76.34,55.47,-5.25,126.56
+Alzheimer's disease and other dementias,High-middle SDI,104.39,48.05,7.92,160.36
+Alzheimer's disease and other dementias,Middle SDI,171.09,61.42,8.3,240.81
+Alzheimer's disease and other dementias,Low-middle SDI,145.16,30.64,13.29,189.09
+Alzheimer's disease and other dementias,Low SDI,141.37,3.76,9.18,154.31
+,,,,,
+"Note: Values are percentage contributions relative to 1990 DALYs among adults aged ≥40 years. Decomposition used an order-averaged Das Gupta approach across population size, age structure, and age-specific DALY rates. Negative values indicate that the component reduced DALYs relative to 1990.",,,,,

@@ -1,0 +1,244 @@
+[
+  {
+    "label": "fig_code_copy",
+    "path": "C:\\Users\\方仔如\\Desktop\\图和代码 - 副本",
+    "exists": true,
+    "is_dir": true,
+    "file_count": 71,
+    "total_size_mb": 331.88,
+    "top_extensions": [
+      [
+        ".csv",
+        33
+      ],
+      [
+        ".txt",
+        9
+      ],
+      [
+        ".png",
+        5
+      ],
+      [
+        ".r",
+        4
+      ],
+      [
+        ".tif",
+        4
+      ],
+      [
+        ".pdf",
+        4
+      ],
+      [
+        ".py",
+        4
+      ],
+      [
+        ".pptx",
+        3
+      ],
+      [
+        ".xlsx",
+        3
+      ],
+      [
+        ".tiff",
+        2
+      ]
+    ]
+  },
+  {
+    "label": "gbd_project",
+    "path": "C:\\Users\\方仔如\\Desktop\\GBD_Project",
+    "exists": true,
+    "is_dir": true,
+    "file_count": 268,
+    "total_size_mb": 475.63,
+    "top_extensions": [
+      [
+        ".csv",
+        79
+      ],
+      [
+        ".txt",
+        47
+      ],
+      [
+        ".png",
+        45
+      ],
+      [
+        ".xlsx",
+        21
+      ],
+      [
+        ".zip",
+        17
+      ],
+      [
+        "[no_ext]",
+        14
+      ],
+      [
+        ".pdf",
+        14
+      ],
+      [
+        ".tiff",
+        12
+      ],
+      [
+        ".jpo",
+        12
+      ],
+      [
+        ".r",
+        4
+      ],
+      [
+        ".jop",
+        1
+      ],
+      [
+        ".jps",
+        1
+      ],
+      [
+        ".pptx",
+        1
+      ]
+    ]
+  },
+  {
+    "label": "my_project_copy",
+    "path": "C:\\Users\\方仔如\\Desktop\\my_project - 副本",
+    "exists": true,
+    "is_dir": true,
+    "file_count": 28,
+    "total_size_mb": 33.23,
+    "top_extensions": [
+      [
+        ".csv",
+        14
+      ],
+      [
+        ".pdf",
+        5
+      ],
+      [
+        ".png",
+        4
+      ],
+      [
+        ".r",
+        2
+      ],
+      [
+        ".pptx",
+        1
+      ],
+      [
+        ".tif",
+        1
+      ],
+      [
+        ".xlsx",
+        1
+      ]
+    ]
+  },
+  {
+    "label": "project_copy",
+    "path": "C:\\Users\\方仔如\\Desktop\\project - 副本",
+    "exists": true,
+    "is_dir": true,
+    "file_count": 70,
+    "total_size_mb": 328.44,
+    "top_extensions": [
+      [
+        ".csv",
+        41
+      ],
+      [
+        ".tif",
+        7
+      ],
+      [
+        ".r",
+        5
+      ],
+      [
+        ".pdf",
+        4
+      ],
+      [
+        ".xlsx",
+        4
+      ],
+      [
+        ".png",
+        3
+      ],
+      [
+        ".tiff",
+        3
+      ],
+      [
+        "[no_ext]",
+        1
+      ],
+      [
+        ".docx",
+        1
+      ],
+      [
+        ".pptx",
+        1
+      ]
+    ]
+  },
+  {
+    "label": "supp_tables_final",
+    "path": "C:\\Users\\方仔如\\Desktop\\Supplementary_Tables最终版.xlsx",
+    "exists": true,
+    "is_dir": false,
+    "file_count": 1,
+    "total_size_mb": 0.11,
+    "top_extensions": [
+      [
+        ".xlsx",
+        1
+      ]
+    ]
+  },
+  {
+    "label": "manuscript_final",
+    "path": "C:\\Users\\方仔如\\Desktop\\Manuscript最终版.docx",
+    "exists": true,
+    "is_dir": false,
+    "file_count": 1,
+    "total_size_mb": 3.52,
+    "top_extensions": [
+      [
+        ".docx",
+        1
+      ]
+    ]
+  },
+  {
+    "label": "final_figures",
+    "path": "C:\\Users\\方仔如\\Desktop\\Figure",
+    "exists": true,
+    "is_dir": true,
+    "file_count": 15,
+    "total_size_mb": 494.24,
+    "top_extensions": [
+      [
+        ".tif",
+        15
+      ]
+    ]
+  }
+]

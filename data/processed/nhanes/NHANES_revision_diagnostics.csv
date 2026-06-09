@@ -1,0 +1,11 @@
+item,value
+Adults aged >=60 with MEC weights/design variables,3472
+Original CFDDS == 77 among analysis sample,18
+DSST non-missing after revised cleaning,3014
+"CKD phenotype non-missing, primary definition",3232
+"CKD phenotype positive, primary definition",1167
+"CKD phenotype negative, primary definition",2065
+"Indeterminate CKD phenotype, primary definition",240
+"CKD phenotype non-missing, both kidney markers measured definition",3137
+Participants with >=3 valid cognitive domains,3124
+Participants with global cognition z-score,3124

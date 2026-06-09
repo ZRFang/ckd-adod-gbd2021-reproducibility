@@ -1,0 +1,6 @@
+Cognitive outcome,Model,Exposure,beta,SE,95% CI,Nominal P value,FDR q value,Unweighted n
+Digit Symbol Substitution Test,Model 3: fully adjusted,ckd,-3.10,0.65,-4.51 to -1.69,<0.001,0.002,2573
+Animal Fluency,Model 3: fully adjusted,ckd,-0.66,0.28,-1.26 to -0.06,0.033,0.042,2643
+CERAD immediate recall,Model 3: fully adjusted,ckd,-0.63,0.24,-1.15 to -0.11,0.021,0.035,2659
+CERAD delayed recall,Model 3: fully adjusted,ckd,-0.18,0.13,-0.46 to 0.11,0.201,0.201,2656
+Global cognition z-score,Model 3: fully adjusted,ckd,-0.15,0.04,-0.25 to -0.06,0.005,0.012,2656

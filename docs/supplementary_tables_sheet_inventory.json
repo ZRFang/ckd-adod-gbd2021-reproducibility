@@ -1,0 +1,773 @@
+[
+  {
+    "sheet": "Table S1",
+    "rows": 21,
+    "cols": 4,
+    "preview": [
+      [
+        "Table S1. GBD extraction parameters, cause definitions, risk factor availability, and SDI/projection inputs.",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Section",
+        "Item",
+        "Specification",
+        "Notes"
+      ],
+      [
+        "Data source",
+        "Primary database",
+        "Global Burden of Disease Study 2021 estimates extracted from the GBD Results Tool / Global Health Data Exchange.",
+        "Publicly available aggregate estimates."
+      ],
+      [
+        "Study period",
+        "Years",
+        "1990–2021 for observed analyses.",
+        "Annual estimates were used for trend, inequality, frontier, ecological, and forecasting inputs."
+      ]
+    ]
+  },
+  {
+    "sheet": "Table S2",
+    "rows": 36,
+    "cols": 6,
+    "preview": [
+      [
+        "Supplementary Table S2. Regional and SDI-specific disability-adjusted life-year burden of chronic kidney disease among a",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Location",
+        "DALYs No. (95% UI) 1990",
+        "DALYs No. (95% UI) 2021",
+        "ASDR  (per 100k) 1990",
+        "ASDR  (per 100k) 2021",
+        "ASDR change, %"
+      ],
+      [
+        "Global",
+        "14,088,896 (12,618,336–15,935,711)",
+        "36,659,708 (32,812,846–40,795,148)",
+        "479.85 (439.18–523.79)",
+        "529.62 (486.25–577.42)",
+        "10.37"
+      ],
+      [
+        "High SDI",
+        "2,492,639 (2,196,350–2,814,945)",
+        "6,688,188 (5,789,124–7,504,033)",
+        "277.64 (250.03–303.24)",
+        "358.51 (324.74–390.20)",
+        "29.13"
+      ]
+    ]
+  },
+  {
+    "sheet": "Table S3",
+    "rows": 32,
+    "cols": 6,
+    "preview": [
+      [
+        "Supplementary Table S3. Regional and SDI-specific disability-adjusted life-year burden of Alzheimer’s disease and other ",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Location",
+        "DALYs No. (95% UI) 1990",
+        "DALYs No. (95% UI) 2021",
+        "ASDR (per 100k) 1990",
+        "ASDR (per 100k) 2021",
+        "ASDR change, %"
+      ],
+      [
+        "Global",
+        "13,572,308 (6,217,951–30,365,398)",
+        "36,332,687 (16,603,806–80,035,727)",
+        "445.75 (206.08–958.03)",
+        "450.98 (212.69–950.16)",
+        "1.18"
+      ],
+      [
+        "High SDI",
+        "5,178,316 (2,398,727–11,333,823)",
+        "11,731,986 (5,397,948–24,844,109)",
+        "475.13 (223.26–1,007.56)",
+        "460.75 (220.37–948.43)",
+        "-3.03"
+      ]
+    ]
+  },
+  {
+    "sheet": "Table S4",
+    "rows": 56,
+    "cols": 17,
+    "preview": [
+      [
+        "Table S4. Detailed incidence, prevalence, and death estimates for CKD and ADOD in 1990 and 2021, globally, across SDI gr",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Disease",
+        "Location",
+        "Incidence, 1990 No. (95% UI)",
+        "Incidence, 2021 No. (95% UI)",
+        "Incidence ASR, 1990",
+        "Incidence ASR, 2021",
+        "Incidence ASR change, 1990–2021",
+        "Prevalence, 1990 No. (95% UI)",
+        "Prevalence, 2021 No. (95% UI)",
+        "Prevalence ASR, 1990"
+      ],
+      [
+        "Chronic kidney disease",
+        "Global",
+        "6,649,174 (4,641,033–8,881,711)",
+        "18,246,814 (13,588,256–23,415,678)",
+        "192.16 (178.69–207.34)",
+        "233.56 (220.02–247.24)",
+        "21.55",
+        "233,967,165 (198,329,433–273,443,250)",
+        "498,953,345 (421,315,668–583,913,489)",
+        "8,072.75 (7,560.37–8,634.07)"
+      ],
+      [
+        "Chronic kidney disease",
+        "High SDI",
+        "2,671,127 (1,905,737–3,554,388)",
+        "5,538,537 (4,158,005–7,086,452)",
+        "252.30 (234.15–272.41)",
+        "277.75 (260.70–295.01)",
+        "10.09",
+        "58,418,840 (50,367,840–67,158,094)",
+        "105,930,144 (92,001,721–120,779,167)",
+        "6,883.99 (6,452.03–7,322.72)"
+      ]
+    ]
+  },
+  {
+    "sheet": "Table S5",
+    "rows": 16,
+    "cols": 6,
+    "preview": [
+      [
+        "Table S5. Order-averaged Das Gupta decomposition results for changes in DALYs in CKD and ADOD by SDI group, 1990–2021.",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Disease",
+        "Region",
+        "Population Growth (%)",
+        "Population Aging (%)",
+        "Epidemiological Change (%)",
+        "Net Change (%)"
+      ],
+      [
+        "Chronic kidney disease",
+        "Global",
+        "120.43",
+        "13.45",
+        "26.33",
+        "160.2"
+      ],
+      [
+        "Chronic kidney disease",
+        "High SDI",
+        "83.21",
+        "31.78",
+        "53.33",
+        "168.32"
+      ]
+    ]
+  },
+  {
+    "sheet": "Table S6",
+    "rows": 11,
+    "cols": 10,
+    "preview": [
+      [
+        "Table S6. Cross-country socioeconomic inequality analyses of CKD and ADOD standard GBD age-standardized DALY rates in 19",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Disease",
+        "Year",
+        "Countries/territories",
+        "Population-weighted mean ASDR",
+        "SII",
+        "SII 95% CI lower",
+        "SII 95% CI upper",
+        "Concentration index",
+        "CI 95% CI lower",
+        "CI 95% CI upper"
+      ],
+      [
+        "CKD",
+        "1990",
+        "204",
+        "534.3",
+        "-514.96",
+        "-922.5",
+        "-259.37",
+        "-0.158",
+        "-0.27",
+        "-0.08"
+      ],
+      [
+        "CKD",
+        "2021",
+        "204",
+        "603.11",
+        "-607.93",
+        "-899.05",
+        "-248.45",
+        "-0.166",
+        "-0.253",
+        "-0.065"
+      ]
+    ]
+  },
+  {
+    "sheet": "Table S7",
+    "rows": 17,
+    "cols": 6,
+    "preview": [
+      [
+        "Supplementary Table S7. Survey-weighted cognitive performance by single-visit CKD phenotype among NHANES participants ag",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Cognitive outcome",
+        "CKD phenotype status",
+        "Weighted mean",
+        "SE",
+        "95% CI",
+        "Unweighted n"
+      ],
+      [
+        "Digit Symbol Substitution Test",
+        "No CKD phenotype",
+        "55.08",
+        "0.65",
+        "53.80 to 56.37",
+        "1883"
+      ],
+      [
+        "Digit Symbol Substitution Test",
+        "CKD phenotype",
+        "44.88",
+        "0.82",
+        "43.28 to 46.48",
+        "973"
+      ]
+    ]
+  },
+  {
+    "sheet": "Table S8",
+    "rows": 31,
+    "cols": 9,
+    "preview": [
+      [
+        "Supplementary Table S8. Sensitivity analyses of kidney-function measures and cognitive performance in NHANES 2011–2014.",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Cognitive outcome",
+        "Sensitivity analysis",
+        "Exposure",
+        "β",
+        "SE",
+        "95% CI",
+        "Nominal P value",
+        "FDR q value",
+        "Unweighted n"
+      ],
+      [
+        "Digit Symbol Substitution Test",
+        "eGFR per 10 mL/min/1.73 m² higher, fully adjusted",
+        "eGFR per 10 mL/min/1.73 m² higher",
+        "0.53",
+        "0.2",
+        "0.11 to 0.96",
+        "0.018",
+        "0.045",
+        "2559"
+      ],
+      [
+        "Animal Fluency",
+        "eGFR per 10 mL/min/1.73 m² higher, fully adjusted",
+        "eGFR per 10 mL/min/1.73 m² higher",
+        "0.11",
+        "0.06",
+        "-0.03 to 0.24",
+        "0.12",
+        "0.15",
+        "2629"
+      ]
+    ]
+  },
+  {
+    "sheet": "Table S9",
+    "rows": 10,
+    "cols": 8,
+    "preview": [
+      [
+        "Supplementary Table S9. Secondary survey-weighted logistic regression analyses for low cognitive performance in NHANES 2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Binary outcome",
+        "Model",
+        "Exposure contrast",
+        "OR",
+        "95% CI",
+        "Nominal P value",
+        "FDR q value",
+        "Unweighted n"
+      ],
+      [
+        "Low DSST",
+        "Model 3: fully adjusted logistic model",
+        "CKD phenotype vs no CKD phenotype",
+        "1.68",
+        "1.13 to 2.51",
+        "0.015",
+        "0.029",
+        "2573"
+      ],
+      [
+        "Low Animal Fluency",
+        "Model 3: fully adjusted logistic model",
+        "CKD phenotype vs no CKD phenotype",
+        "1.22",
+        "0.91 to 1.63",
+        "0.174",
+        "0.233",
+        "2643"
+      ]
+    ]
+  },
+  {
+    "sheet": "Table S10",
+    "rows": 88,
+    "cols": 5,
+    "preview": [
+      [
+        "Supplementary Table S10. NHANES sample derivation, variable definitions, and low-cognition cutoffs for the secondary kid",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Panel A. Sample derivation and analytic sample sizes",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Step / analytic component",
+        "Unweighted n",
+        "Criterion / definition",
+        "Notes",
+        "Source variable(s) / file"
+      ],
+      [
+        "NHANES 2011–2014 merged public-use sample",
+        "19931",
+        "All participants in the merged 2011–2012 and 2013–2014 public-use files.",
+        "Starting sample before age restriction.",
+        "NHANES_2011_2014_raw_merged.csv"
+      ]
+    ]
+  },
+  {
+    "sheet": "Table S11",
+    "rows": 43,
+    "cols": 7,
+    "preview": [
+      [
+        "Table S11. Regional ecological robustness analyses for the association between CKD and ADOD burden across 21 GBD geograp",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Outcome",
+        "log-transformed ADOD age-standardized DALY rate (ASDR)",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Primary ecological predictor",
+        "log-transformed CKD age-standardized DALY rate (ASDR)",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "sheet": "Table S12",
+    "rows": 45,
+    "cols": 7,
+    "preview": [
+      [
+        "Table S12. Country-level ecological sensitivity analyses for the association between CKD and ADOD burden across 204 coun",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Outcome",
+        "log-transformed ADOD age-standardized DALY rate (ASDR)",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Primary ecological predictor",
+        "log-transformed CKD age-standardized DALY rate (ASDR)",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Analytical unit",
+        "204 countries and territories",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "sheet": "Table S13",
+    "rows": 27,
+    "cols": 12,
+    "preview": [
+      [
+        "Table S13. Top 10 SDI-specific frontier gaps for CKD and ADOD standard GBD age-standardized DALY rates in 2021.",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Disease",
+        "Rank",
+        "Location ID",
+        "Location",
+        "Year",
+        "SDI",
+        "SDI group",
+        "Observed ASDR",
+        "Frontier ASDR",
+        "Effective difference"
+      ],
+      [
+        "CKD",
+        "1",
+        "183",
+        "Mauritius",
+        "2021",
+        "0.718",
+        "High-middle SDI",
+        "2196.12",
+        "192.72",
+        "2003.39"
+      ],
+      [
+        "CKD",
+        "2",
+        "298",
+        "American Samoa",
+        "2021",
+        "0.724",
+        "High-middle SDI",
+        "1950.94",
+        "188.63",
+        "1762.31"
+      ]
+    ]
+  },
+  {
+    "sheet": "Table S14",
+    "rows": 211,
+    "cols": 13,
+    "preview": [
+      [
+        "Table S14. Country-level SDI-based frontier gaps for CKD standard GBD age-standardized DALY rates in 2021.",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Rank",
+        "Location ID",
+        "Location",
+        "Year",
+        "Observed ASDR",
+        "ASDR lower",
+        "ASDR upper",
+        "Population",
+        "SDI",
+        "SDI group"
+      ],
+      [
+        "1",
+        "183",
+        "Mauritius",
+        "2021",
+        "2196.12",
+        "2043.11",
+        "2318.87",
+        "1271964",
+        "0.718",
+        "High-middle SDI"
+      ],
+      [
+        "2",
+        "298",
+        "American Samoa",
+        "2021",
+        "1950.94",
+        "1545.88",
+        "2408.41",
+        "49759",
+        "0.724",
+        "High-middle SDI"
+      ]
+    ]
+  },
+  {
+    "sheet": "Table S15",
+    "rows": 211,
+    "cols": 13,
+    "preview": [
+      [
+        "Table S15. Country-level SDI-based frontier gaps for ADOD standard GBD age-standardized DALY rates in 2021.",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Rank",
+        "Location ID",
+        "Location",
+        "Year",
+        "Observed ASDR",
+        "ASDR lower",
+        "ASDR upper",
+        "Population",
+        "SDI",
+        "SDI group"
+      ],
+      [
+        "1",
+        "171",
+        "Democratic Republic of the Congo",
+        "2021",
+        "600.24",
+        "256.06",
+        "1393.32",
+        "90017764",
+        "0.383",
+        "Low SDI"
+      ],
+      [
+        "2",
+        "160",
+        "Afghanistan",
+        "2021",
+        "577.72",
+        "251.23",
+        "1271.17",
+        "31222196",
+        "0.337",
+        "Low SDI"
+      ]
+    ]
+  },
+  {
+    "sheet": "Table S16",
+    "rows": 16,
+    "cols": 15,
+    "preview": [
+      [
+        "Table S16. ARIMA model specifications, in-sample fit metrics, and residual diagnostics based on standard GBD ASDR series",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Disease",
+        "Location",
+        "ARIMA model",
+        "AIC",
+        "AICc",
+        "BIC",
+        "Log-likelihood",
+        "RMSE",
+        "MAE",
+        "MAPE"
+      ],
+      [
+        "ADOD",
+        "Global",
+        "ARIMA(0,1,0)",
+        "101.25787564891",
+        "101.395806683393",
+        "102.691862853395",
+        "-49.6289378244553",
+        "1.1833419268272",
+        "0.584434974513088",
+        "0.130606095719871"
+      ],
+      [
+        "ADOD",
+        "High SDI",
+        "ARIMA(0,1,0)",
+        "49.1763841664231",
+        "49.6049555949945",
+        "52.0443585753934",
+        "-22.5881920832115",
+        "0.500644654704405",
+        "0.431007238141559",
+        "0.0919774233065895"
+      ]
+    ]
+  },
+  {
+    "sheet": "Table S17",
+    "rows": 21,
+    "cols": 5,
+    "preview": [
+      [
+        "Supplementary Table S17. Exploratory ARIMA-based extensions of standard GBD age-standardised DALY rates for CKD and ADOD",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Region",
+        "2021 ASDR (95% UI)",
+        "2040 projected ASDR (95% PI)",
+        "Change, %",
+        "ARIMA(p,d,q)"
+      ],
+      [
+        "Chronic kidney disease",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Global",
+        "529.62 (486.25–577.42)",
+        "532.38 (480.40–584.36)",
+        "0.52",
+        "ARIMA(1,1,0)"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "label": "nhanes_raw",
+  "path": "C:\\Users\\方仔如\\Desktop\\NHANES_raw",
+  "exists": true,
+  "file_count": 55,
+  "total_size_mb": 57.56,
+  "top_extensions": [
+    [
+      ".csv",
+      21
+    ],
+    [
+      ".xpt",
+      20
+    ],
+    [
+      ".r",
+      4
+    ],
+    [
+      ".pdf",
+      2
+    ],
+    [
+      ".png",
+      2
+    ],
+    [
+      ".rds",
+      2
+    ],
+    [
+      ".txt",
+      2
+    ],
+    [
+      ".tiff",
+      1
+    ],
+    [
+      ".tif",
+      1
+    ]
+  ],
+  "kind_counts": [
+    [
+      "data",
+      45
+    ],
+    [
+      "figure",
+      6
+    ],
+    [
+      "code",
+      4
+    ]
+  ]
+}

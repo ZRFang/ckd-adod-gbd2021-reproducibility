@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "scope": "Repository code files under code/gbd and code/nhanes.",
+  "cleanup_actions": [
+    "Converted public-facing comments and console messages to English.",
+    "Removed emoji and non-ASCII console text from code files.",
+    "Replaced hard-coded local desktop paths with repository-relative paths where possible.",
+    "Removed interactive file/folder pickers from public scripts.",
+    "Updated file_manifest.csv checksums after code cleanup."
+  ],
+  "changed_files_last_run": [],
+  "post_cleanup_findings": {},
+  "static_checks": {
+    "cjk_characters": "passed",
+    "emoji": "passed",
+    "local_drive_paths": "passed",
+    "interactive_file_pickers": "passed"
+  }
+}
